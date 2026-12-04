@@ -315,22 +315,29 @@ export async function handleApiRequest(req, res, port = PORT) {
 
       // ================= PUBLIC API =================
       if (method === 'GET' && pathname === '/api/public/sites') {
-        const list = db.sites
-          .filter((s) => s.published !== false)
-          .map((s) => ({
-            id: s.id,
-            slug: s.slug,
-            name: s.name,
-            bio: s.bio,
-            category: s.category,
-            verified: s.verified,
-            statusText: s.statusText,
-            avatarUrl: s.avatarUrl,
-            avatarEmoji: s.avatarEmoji,
-            theme: s.theme,
-            linksCount: (s.blocks || []).filter((b) => b.active !== false && b.type !== 'header').length
-          }));
-        return sendJson(res, 200, { sites: list });
+        const published = db.sites.filter((s) => s.published !== false);
+        const list = published.map((s) => ({
+          id: s.id,
+          slug: s.slug,
+          name: s.name,
+          bio: s.bio,
+          category: s.category,
+          verified: s.verified,
+          statusText: s.statusText,
+          avatarUrl: s.avatarUrl,
+          avatarEmoji: s.avatarEmoji,
+          theme: s.theme,
+          linksCount: (s.blocks || []).filter((b) => b.active !== false && b.type !== 'header').length
+        }));
+        const pubIds = new Set(published.map((s) => s.id));
+        const realEvents = (db.events || []).filter((e) => pubIds.has(e.siteId));
+        const stats = {
+          totalSites: list.length,
+          totalLinks: list.reduce((sum, s) => sum + s.linksCount, 0),
+          totalViews: realEvents.filter((e) => e.type === 'view').length,
+          totalClicks: realEvents.filter((e) => e.type === 'click').length
+        };
+        return sendJson(res, 200, { sites: list, stats });
       }
 
       const publicSiteMatch = pathname.match(/^\/api\/public\/sites\/([^/]+)$/);
@@ -659,12 +666,19 @@ export async function handleApiRequest(req, res, port = PORT) {
         }
 
         const analyticsMatch = pathname.match(/^\/api\/admin\/sites\/([^/]+)\/analytics$/);
-        if (method === 'GET' && analyticsMatch) {
+        if (analyticsMatch) {
           const id = decodeURIComponent(analyticsMatch[1]);
           const site = db.sites.find((s) => s.id === id);
           if (!site) return sendJson(res, 404, { error: 'Site tidak ditemukan.' });
-          const days = Math.min(90, Math.max(1, Number(urlObj.searchParams.get('days') || 14)));
-          return sendJson(res, 200, { analytics: computeSiteAnalytics(db, site, days) });
+          if (method === 'GET') {
+            const days = Math.min(90, Math.max(1, Number(urlObj.searchParams.get('days') || 14)));
+            return sendJson(res, 200, { analytics: computeSiteAnalytics(db, site, days) });
+          }
+          if (method === 'DELETE') {
+            db.events = db.events.filter((e) => e.siteId !== id);
+            saveDB(db);
+            return sendJson(res, 200, { ok: true });
+          }
         }
 
         const leadsMatch = pathname.match(/^\/api\/admin\/sites\/([^/]+)\/leads$/);

@@ -121,6 +121,13 @@ async function renderDirectory() {
     const res = await fetch(`${API_URL}/api/public/sites`);
     const data = await res.json();
     const allSites = data.sites || [];
+    const stats = data.stats || {
+      totalSites: allSites.length,
+      totalLinks: allSites.reduce((sum, s) => sum + (s.linksCount || 0), 0),
+      totalViews: 0,
+      totalClicks: 0
+    };
+    const featured = allSites[0] || null;
 
     const renderCards = (list) =>
       list.length
@@ -153,7 +160,7 @@ async function renderDirectory() {
         <div class="saas-wrap">
           <nav class="saas-nav" aria-label="Navigasi Utama">
             <a class="saas-brand" href="/">
-              <span class="saas-brand-icon">${SAAS_ICONS.logo}</span>
+              <img class="saas-brand-logo" src="/shared/logo.jpg" alt="Link Me" />
               <span>Link Me</span>
             </a>
             <a class="s-btn s-btn-primary s-btn-sm" href="${escapeHtml(ADMIN_URL)}" target="_blank" rel="noopener">
@@ -185,12 +192,13 @@ async function renderDirectory() {
                 <div class="phone-3d">
                   <div class="phone-3d-screen">
                     <div class="phone-3d-notch"></div>
-                    <div class="phone-3d-avatar">LM</div>
-                    <div class="phone-3d-name">Link Me</div>
+                    <div class="phone-3d-avatar">
+                      <img src="${escapeHtml(featured?.avatarUrl || '/shared/logo.jpg')}" alt="${escapeHtml(featured?.name || 'Link Me')}" />
+                    </div>
+                    <div class="phone-3d-name">${escapeHtml(featured?.name || 'Link Me')}</div>
                     <div class="phone-3d-links">
-                      <div class="phone-3d-btn accent"><span>Website Resmi</span><span>↗</span></div>
-                      <div class="phone-3d-btn"><span>Order WhatsApp</span><span>↗</span></div>
-                      <div class="phone-3d-btn"><span>Katalog Produk</span><span>↗</span></div>
+                      <div class="phone-3d-btn accent"><span>WhatsApp</span><span>↗</span></div>
+                      <div class="phone-3d-btn"><span>Website & Katalog</span><span>↗</span></div>
                       <div class="phone-3d-btn"><span>Instagram</span><span>↗</span></div>
                     </div>
                   </div>
@@ -199,24 +207,24 @@ async function renderDirectory() {
                 <div class="float-card float-card-1">
                   <div class="float-icon emerald">${SAAS_ICONS.chart}</div>
                   <div>
-                    <div class="float-label">Click-Through Rate</div>
-                    <div class="float-val">+248% Live</div>
+                    <div class="float-label">Total Kunjungan</div>
+                    <div class="float-val">${stats.totalViews.toLocaleString('id-ID')} Views</div>
                   </div>
                 </div>
 
                 <div class="float-card float-card-2">
                   <div class="float-icon cyan">${SAAS_ICONS.sparkles}</div>
                   <div>
-                    <div class="float-label">Fast Redirect</div>
-                    <div class="float-val">&lt;50ms Ready</div>
+                    <div class="float-label">Total Link</div>
+                    <div class="float-val">${stats.totalLinks} Link Aktif</div>
                   </div>
                 </div>
 
                 <div class="float-card float-card-3">
                   <div class="float-icon indigo">${SAAS_ICONS.layers}</div>
                   <div>
-                    <div class="float-label">Multi-Business</div>
-                    <div class="float-val">${allSites.length} Site Aktif</div>
+                    <div class="float-label">Bisnis Aktif</div>
+                    <div class="float-val">${stats.totalSites} Site</div>
                   </div>
                 </div>
               </div>
@@ -238,7 +246,10 @@ async function renderDirectory() {
           </section>
 
           <footer class="saas-footer">
-            Link Me © ${new Date().getFullYear()}
+            <span style="display:inline-flex;align-items:center;gap:8px;">
+              <img src="/shared/logo.jpg" alt="Link Me" style="width:20px;height:20px;border-radius:6px;object-fit:cover;"/>
+              <span>Link Me © ${new Date().getFullYear()}</span>
+            </span>
           </footer>
         </div>
       </div>

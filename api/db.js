@@ -284,11 +284,7 @@ function createSeedData() {
     }
   ];
 
-  const events = [
-    ...generateSeedEvents('site_kopi_senja', ['blk_ks_2', 'blk_ks_3', 'blk_ks_4', 'blk_ks_5']),
-    ...generateSeedEvents('site_aura_studio', ['blk_as_1', 'blk_as_2', 'blk_as_3', 'blk_as_4']),
-    ...generateSeedEvents('site_lumina_skin', ['blk_ls_2', 'blk_ls_3', 'blk_ls_4', 'blk_ls_5'])
-  ];
+  const events = [];
 
   const leads = [
     {

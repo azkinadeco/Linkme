@@ -136,6 +136,22 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   letter-spacing: -0.03em;
 }
 
+.saas-brand-logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  object-fit: cover;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(6, 182, 212, 0.35);
+}
+
+.phone-3d-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
 .saas-brand-icon {
   width: 32px;
   height: 32px;
@@ -717,6 +733,38 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 
 @media (max-width: 520px) {
+  .stage-3d-wrap {
+    min-height: 320px;
+    overflow: visible;
+  }
+  .stage-3d {
+    width: 248px;
+  }
+  .phone-3d {
+    width: 236px;
+  }
+  .float-card {
+    padding: 7px 10px;
+    border-radius: 12px;
+    gap: 7px;
+  }
+  .float-icon {
+    width: 26px;
+    height: 26px;
+  }
+  .float-label { font-size: 9.5px; }
+  .float-val { font-size: 11.5px; }
+  .float-card-1 { left: -24px; top: 8px; }
+  .float-card-2 { right: -24px; top: 128px; }
+  .float-card-3 { left: -18px; bottom: 8px; }
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .hero-actions .s-btn {
+    width: 100%;
+    min-height: 48px;
+  }
   .pub-modal-backdrop {
     align-items: flex-end;
     padding: 0;

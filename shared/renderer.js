@@ -68,6 +68,10 @@ export function renderLinkMePage(site, options = {}) {
   const { isPreview = false, showBranding = true, apiBase = '' } = options;
   const { theme, styleAttr } = getThemeVars(site.theme);
   const btnStyleClass = `lm-btn-style-${theme.btnStyle || 'filled'}`;
+  const avatarShapeClass = `lm-avatar-${theme.avatarShape || 'circle'}`;
+  const hoverClass = `lm-hover-${theme.hoverEffect || 'lift'}`;
+  const densityClass = `lm-density-${theme.density || 'normal'}`;
+  const alignClass = theme.profileAlign === 'left' ? 'lm-profile-left' : '';
   const hasBgImage = Boolean(theme.bgImage);
   const bgImageStyle = hasBgImage ? `; background-image: url('${escapeHtml(theme.bgImage)}')` : '';
 
@@ -187,7 +191,7 @@ export function renderLinkMePage(site, options = {}) {
     .join('');
 
   return `
-    <div class="lm-canvas ${hasBgImage ? 'lm-has-bg-image' : ''}" style="${styleAttr}${bgImageStyle}">
+    <div class="lm-canvas ${hoverClass} ${densityClass} ${hasBgImage ? 'lm-has-bg-image' : ''}" style="${styleAttr}${bgImageStyle}">
       ${
         !hasBgImage
           ? `<div class="lm-ambient" aria-hidden="true"><div class="lm-orb lm-orb-1"></div><div class="lm-orb lm-orb-2"></div></div>`
@@ -206,8 +210,8 @@ export function renderLinkMePage(site, options = {}) {
           </div>
         </div>
 
-        <header class="lm-profile">
-          <div class="lm-avatar-wrap">
+        <header class="lm-profile ${alignClass}">
+          <div class="lm-avatar-wrap ${avatarShapeClass}">
             <div class="lm-avatar">${avatarHtml}</div>
           </div>
           <div class="lm-name-row">
@@ -224,7 +228,7 @@ export function renderLinkMePage(site, options = {}) {
 
         ${
           showBranding && site.showBranding !== false
-            ? `<footer class="lm-footer"><a class="lm-footer-pill" href="/" ${isPreview ? 'onclick="return false"' : ''}><span class="lm-footer-dot"></span><span>Link Me</span></a></footer>`
+            ? `<footer class="lm-footer"><a class="lm-footer-pill" href="/" ${isPreview ? 'onclick="return false"' : ''}><img class="lm-footer-logo" src="/shared/logo.jpg" alt="Link Me"/><span>Link Me</span></a></footer>`
             : ''
         }
       </div>

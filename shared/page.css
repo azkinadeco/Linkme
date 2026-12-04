@@ -195,6 +195,52 @@
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+.lm-avatar-squircle, .lm-avatar-squircle .lm-avatar { border-radius: 26% !important; }
+.lm-avatar-square, .lm-avatar-square .lm-avatar { border-radius: 14px !important; }
+
+.lm-profile-left {
+  align-items: flex-start !important;
+  text-align: left !important;
+}
+
+.lm-profile-left .lm-socials {
+  justify-content: flex-start !important;
+}
+
+.lm-density-compact .lm-blocks { gap: 8px; }
+.lm-density-compact .lm-btn { min-height: 52px; }
+.lm-density-spacious .lm-blocks { gap: 15px; }
+.lm-density-spacious .lm-btn { min-height: 64px; }
+
+/* Extra Hover Animation Modes */
+.lm-hover-glow .lm-btn:hover {
+  box-shadow: 0 0 0 2px var(--lm-accent), 0 12px 28px color-mix(in srgb, var(--lm-accent) 32%, transparent);
+}
+.lm-hover-scale .lm-btn:hover {
+  transform: scale(1.03);
+}
+.lm-hover-shimmer .lm-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transition: left 0.55s ease;
+  pointer-events: none;
+}
+.lm-hover-shimmer .lm-btn:hover::after {
+  left: 140%;
+}
+
+.lm-footer-logo {
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
 .lm-avatar-wrap:hover {
   transform: scale(1.05) rotate(2deg);
 }

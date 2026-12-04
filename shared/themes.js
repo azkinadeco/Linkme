@@ -1,4 +1,164 @@
 export const THEMES = {
+  'linkme-aurora': {
+    id: 'linkme-aurora',
+    name: 'Link Me Signature',
+    category: 'Signature',
+    bgType: 'gradient',
+    bgColor: '#070b18',
+    bgGradient: 'radial-gradient(circle at 15% 10%, #1d4ed8 0%, #0b1126 48%, #1e1038 100%)',
+    textColor: '#f8fafc',
+    mutedColor: '#94a3b8',
+    cardBg: 'rgba(15, 23, 42, 0.72)',
+    cardBorder: 'rgba(34, 211, 238, 0.24)',
+    btnBg: 'rgba(255, 255, 255, 0.08)',
+    btnText: '#f8fafc',
+    btnBorder: 'rgba(168, 85, 247, 0.35)',
+    btnStyle: 'glass',
+    btnRadius: 'pill',
+    accentColor: '#06b6d4',
+    fontFamily: '"Plus Jakarta Sans", Inter, -apple-system, sans-serif',
+    isDark: true
+  },
+  'apple-frost': {
+    id: 'apple-frost',
+    name: 'Apple Frost',
+    category: 'iOS Clean',
+    bgType: 'gradient',
+    bgColor: '#f2f4f8',
+    bgGradient: 'linear-gradient(165deg, #ffffff 0%, #eef2f7 52%, #e6edf8 100%)',
+    textColor: '#0f172a',
+    mutedColor: '#475569',
+    cardBg: 'rgba(255, 255, 255, 0.78)',
+    cardBorder: 'rgba(15, 23, 42, 0.08)',
+    btnBg: 'rgba(255, 255, 255, 0.9)',
+    btnText: '#0f172a',
+    btnBorder: 'rgba(15, 23, 42, 0.09)',
+    btnStyle: 'soft',
+    btnRadius: 'rounded',
+    accentColor: '#2563eb',
+    fontFamily: '-apple-system, BlinkMacSystemFont, "Plus Jakarta Sans", sans-serif',
+    isDark: false
+  },
+  'lavender-dream': {
+    id: 'lavender-dream',
+    name: 'Lavender Dream',
+    category: 'Pastel',
+    bgType: 'gradient',
+    bgColor: '#f5f3ff',
+    bgGradient: 'linear-gradient(155deg, #f5f3ff 0%, #fae8ff 50%, #e0f2fe 100%)',
+    textColor: '#2e1065',
+    mutedColor: '#6d28d9',
+    cardBg: 'rgba(255, 255, 255, 0.84)',
+    cardBorder: 'rgba(168, 85, 247, 0.22)',
+    btnBg: 'rgba(255, 255, 255, 0.92)',
+    btnText: '#3b0764',
+    btnBorder: 'rgba(192, 132, 252, 0.45)',
+    btnStyle: 'soft',
+    btnRadius: 'pill',
+    accentColor: '#9333ea',
+    fontFamily: '"Plus Jakarta Sans", Inter, -apple-system, sans-serif',
+    isDark: false
+  },
+  'rose-velvet': {
+    id: 'rose-velvet',
+    name: 'Rose Velvet',
+    category: 'Editorial',
+    bgType: 'gradient',
+    bgColor: '#fff1f2',
+    bgGradient: 'linear-gradient(160deg, #fff5f5 0%, #ffe4e6 55%, #fecdd3 100%)',
+    textColor: '#4c0519',
+    mutedColor: '#9f1239',
+    cardBg: 'rgba(255, 255, 255, 0.86)',
+    cardBorder: 'rgba(244, 63, 94, 0.22)',
+    btnBg: '#881337',
+    btnText: '#fff1f2',
+    btnBorder: '#881337',
+    btnStyle: 'filled',
+    btnRadius: 'pill',
+    accentColor: '#e11d48',
+    fontFamily: 'Georgia, "Times New Roman", serif',
+    isDark: false
+  },
+  'matcha-latte': {
+    id: 'matcha-latte',
+    name: 'Matcha Latte',
+    category: 'Organic',
+    bgType: 'gradient',
+    bgColor: '#f4f7f2',
+    bgGradient: 'linear-gradient(165deg, #f7faf5 0%, #e8f1e4 100%)',
+    textColor: '#1a2e1a',
+    mutedColor: '#4d6b4d',
+    cardBg: '#ffffff',
+    cardBorder: '#d4e4ce',
+    btnBg: '#2f4f32',
+    btnText: '#f7faf5',
+    btnBorder: '#2f4f32',
+    btnStyle: 'filled',
+    btnRadius: 'rounded',
+    accentColor: '#4d7c0f',
+    fontFamily: '"Plus Jakarta Sans", Inter, -apple-system, sans-serif',
+    isDark: false
+  },
+  'sky-breeze': {
+    id: 'sky-breeze',
+    name: 'Sky Breeze',
+    category: 'Fresh',
+    bgType: 'gradient',
+    bgColor: '#f0f9ff',
+    bgGradient: 'linear-gradient(160deg, #e0f2fe 0%, #f0f9ff 50%, #ecfeff 100%)',
+    textColor: '#0c4a6e',
+    mutedColor: '#0369a1',
+    cardBg: 'rgba(255, 255, 255, 0.86)',
+    cardBorder: 'rgba(14, 165, 233, 0.24)',
+    btnBg: '#0284c7',
+    btnText: '#ffffff',
+    btnBorder: '#0284c7',
+    btnStyle: 'filled',
+    btnRadius: 'pill',
+    accentColor: '#06b6d4',
+    fontFamily: '"Plus Jakarta Sans", Inter, -apple-system, sans-serif',
+    isDark: false
+  },
+  'terracotta-clay': {
+    id: 'terracotta-clay',
+    name: 'Terracotta Clay',
+    category: 'Warm',
+    bgType: 'gradient',
+    bgColor: '#faf3ec',
+    bgGradient: 'linear-gradient(160deg, #fdf6ee 0%, #f5e1cf 100%)',
+    textColor: '#431407',
+    mutedColor: '#9a3412',
+    cardBg: '#fffaf5',
+    cardBorder: '#e7c8ae',
+    btnBg: '#c2410c',
+    btnText: '#fff7ed',
+    btnBorder: '#c2410c',
+    btnStyle: 'soft',
+    btnRadius: 'rounded',
+    accentColor: '#ea580c',
+    fontFamily: '"Plus Jakarta Sans", Inter, -apple-system, sans-serif',
+    isDark: false
+  },
+  'carbon-pro': {
+    id: 'carbon-pro',
+    name: 'Carbon Pro',
+    category: 'Stealth',
+    bgType: 'gradient',
+    bgColor: '#111113',
+    bgGradient: 'linear-gradient(180deg, #18181b 0%, #09090b 100%)',
+    textColor: '#f4f4f5',
+    mutedColor: '#a1a1aa',
+    cardBg: 'rgba(39, 39, 42, 0.72)',
+    cardBorder: 'rgba(255, 255, 255, 0.12)',
+    btnBg: '#27272a',
+    btnText: '#fafafa',
+    btnBorder: 'rgba(255, 255, 255, 0.14)',
+    btnStyle: 'filled',
+    btnRadius: 'rounded',
+    accentColor: '#e4e4e7',
+    fontFamily: '"Space Grotesk", Inter, -apple-system, sans-serif',
+    isDark: true
+  },
   'minimal-light': {
     id: 'minimal-light',
     name: 'Minimal Light',
@@ -223,6 +383,30 @@ export const BUTTON_RADII = [
   { id: 'sharp', label: 'Sharp (6px)', px: '6px' },
   { id: 'rounded', label: 'Rounded (14px)', px: '14px' },
   { id: 'pill', label: 'Pill (999px)', px: '999px' }
+];
+
+export const AVATAR_SHAPES = [
+  { id: 'circle', label: 'Bulat (Circle)' },
+  { id: 'squircle', label: 'iOS Squircle' },
+  { id: 'square', label: 'Kotak Halus' }
+];
+
+export const HOVER_EFFECTS = [
+  { id: 'lift', label: 'Smooth Lift' },
+  { id: 'glow', label: 'Accent Glow' },
+  { id: 'shimmer', label: 'Light Shimmer' },
+  { id: 'scale', label: 'Spring Pop' }
+];
+
+export const LAYOUT_DENSITIES = [
+  { id: 'compact', label: 'Rapat (Compact)' },
+  { id: 'normal', label: 'Standar (Nyaman)' },
+  { id: 'spacious', label: 'Lega (Spacious)' }
+];
+
+export const PROFILE_ALIGNMENTS = [
+  { id: 'center', label: 'Tengah (Klasik)' },
+  { id: 'left', label: 'Kiri (Editorial)' }
 ];
 
 export const SOCIAL_PLATFORMS = [

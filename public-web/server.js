@@ -19,6 +19,9 @@ const MIME = {
   '.json': 'application/json; charset=utf-8',
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
   '.ico': 'image/x-icon'
 };
 
@@ -53,6 +56,8 @@ function renderHtmlShell({ title, description, slug = '' }) {
   <meta name="theme-color" content="#050712" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="icon" type="image/jpeg" href="/shared/logo.jpg" />
+  <link rel="apple-touch-icon" href="/shared/logo.jpg" />
   <title>${escapeAttr(title)}</title>
   <meta name="description" content="${escapeAttr(description)}" />
   <meta property="og:title" content="${escapeAttr(title)}" />
@@ -61,8 +66,8 @@ function renderHtmlShell({ title, description, slug = '' }) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/shared/page.css?v=5" />
-  <link rel="stylesheet" href="/assets/public.css?v=5" />
+  <link rel="stylesheet" href="/shared/page.css?v=6" />
+  <link rel="stylesheet" href="/assets/public.css?v=6" />
 </head>
 <body>
   <div id="app" data-slug="${escapeAttr(slug)}" data-api-url="${escapeAttr(API_URL)}" data-admin-url="${escapeAttr(ADMIN_URL)}">
@@ -72,7 +77,7 @@ function renderHtmlShell({ title, description, slug = '' }) {
   </div>
   <div id="modal-root"></div>
   <div id="toast-root"></div>
-  <script type="module" src="/assets/app.js?v=5"></script>
+  <script type="module" src="/assets/app.js?v=6"></script>
 </body>
 </html>`;
 }

@@ -1,4 +1,4 @@
-import { THEME_LIST, FONT_OPTIONS, BUTTON_STYLES, BUTTON_RADII, SOCIAL_PLATFORMS, resolveTheme } from '/shared/themes.js';
+import { THEME_LIST, FONT_OPTIONS, BUTTON_STYLES, BUTTON_RADII, AVATAR_SHAPES, HOVER_EFFECTS, LAYOUT_DENSITIES, PROFILE_ALIGNMENTS, SOCIAL_PLATFORMS, resolveTheme } from '/shared/themes.js';
 import { renderLinkMePage, escapeHtml } from '/shared/renderer.js';
 import { generateQRSVG } from '/shared/qrcode.js';
 
@@ -130,7 +130,7 @@ function renderLogin(errorMsg = '') {
     <div class="login-wrap">
       <div class="login-card">
         <div class="brand-row">
-          <span class="brand-badge">LM</span>
+          <img src="/shared/logo.jpg" alt="Link Me" style="width:42px;height:42px;border-radius:11px;object-fit:cover;border:1px solid var(--border);"/>
           <div>
             <div class="brand-title">Link Me Admin</div>
             <div class="brand-sub">Multi-Business Studio</div>
@@ -393,7 +393,7 @@ function renderSidebar() {
   return `
     <aside class="sidebar">
       <div class="brand-row" style="padding:0 8px;">
-        <span class="brand-badge">LM</span>
+        <img src="/shared/logo.jpg" alt="Link Me" style="width:38px;height:38px;border-radius:10px;object-fit:cover;background:#fff;"/>
         <div>
           <div class="brand-title">Link Me</div>
           <div class="brand-sub">Admin Studio</div>
@@ -673,7 +673,7 @@ function renderThemeTab(site) {
 
   return `
     <div class="panel-card">
-      <h3>Pilih Tema Preset (10 Tema Kurasi)</h3>
+      <h3>Pilih Tema Preset (${THEME_LIST.length} Tema Kurasi)</h3>
       <div class="theme-grid">
         ${THEME_LIST.map((t) => {
           const bg = t.bgType === 'gradient' ? t.bgGradient : t.bgColor;
@@ -702,6 +702,30 @@ function renderThemeTab(site) {
           <label>Sudut Tombol</label>
           <select class="select" data-tf="btnRadius">
             ${BUTTON_RADII.map((r) => `<option value="${r.id}" ${resolved.btnRadius === r.id ? 'selected' : ''}>${r.label}</option>`).join('')}
+          </select>
+        </div>
+        <div class="field">
+          <label>Bentuk Foto Profil</label>
+          <select class="select" data-tf="avatarShape">
+            ${AVATAR_SHAPES.map((a) => `<option value="${a.id}" ${(resolved.avatarShape || 'circle') === a.id ? 'selected' : ''}>${a.label}</option>`).join('')}
+          </select>
+        </div>
+        <div class="field">
+          <label>Animasi Hover Tombol</label>
+          <select class="select" data-tf="hoverEffect">
+            ${HOVER_EFFECTS.map((h) => `<option value="${h.id}" ${(resolved.hoverEffect || 'lift') === h.id ? 'selected' : ''}>${h.label}</option>`).join('')}
+          </select>
+        </div>
+        <div class="field">
+          <label>Kerapatan / Jarak Link</label>
+          <select class="select" data-tf="density">
+            ${LAYOUT_DENSITIES.map((d) => `<option value="${d.id}" ${(resolved.density || 'normal') === d.id ? 'selected' : ''}>${d.label}</option>`).join('')}
+          </select>
+        </div>
+        <div class="field">
+          <label>Tata Letak Profil</label>
+          <select class="select" data-tf="profileAlign">
+            ${PROFILE_ALIGNMENTS.map((p) => `<option value="${p.id}" ${(resolved.profileAlign || 'center') === p.id ? 'selected' : ''}>${p.label}</option>`).join('')}
           </select>
         </div>
         <div class="field full">
@@ -839,12 +863,13 @@ function renderAnalyticsTab() {
   const totalDev = Math.max(1, (a.devices.mobile || 0) + (a.devices.desktop || 0) + (a.devices.tablet || 0));
 
   return `
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-      <strong>Performa Halaman</strong>
-      <div style="display:flex;gap:6px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:8px;">
+      <strong>Performa Halaman (Data Real)</strong>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
         ${[7, 14, 30]
           .map((d) => `<button class="btn btn-sm ${state.analyticsDays === d ? 'btn-primary' : 'btn-outline'}" data-days="${d}">${d} Hari</button>`)
           .join('')}
+        <button class="btn btn-danger btn-sm" id="btn-reset-analytics">Reset</button>
       </div>
     </div>
 
@@ -1452,13 +1477,21 @@ function bindEvents() {
     });
   });
 
-  // Analytics range buttons
+  // Analytics range buttons & reset
   root.querySelectorAll('[data-days]').forEach((btn) => {
     btn.addEventListener('click', async () => {
       state.analyticsDays = Number(btn.dataset.days);
       await loadAnalytics();
       renderApp();
     });
+  });
+  document.getElementById('btn-reset-analytics')?.addEventListener('click', async () => {
+    if (!confirm('Reset semua data analitik untuk bisnis ini ke 0?')) return;
+    await api(`/api/admin/sites/${encodeURIComponent(site.id)}/analytics`, { method: 'DELETE' });
+    await loadAnalytics();
+    await loadOverview();
+    renderApp();
+    toast('Analitik berhasil di-reset ke 0.');
   });
 
   // Leads actions
