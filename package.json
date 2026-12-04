@@ -1,0 +1,15 @@
+{
+  "name": "link-me",
+  "version": "1.0.0",
+  "description": "Link Me — Modern Multi-Business Link-in-Bio Platform with Separate Public & Admin Web Apps",
+  "type": "module",
+  "scripts": {
+    "start": "node start.js",
+    "start:api": "node api/server.js",
+    "start:public": "node public-web/server.js",
+    "start:admin": "node admin-web/server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
