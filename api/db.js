@@ -339,8 +339,22 @@ let cacheFetchedAt = 0;
 let githubFileSha = null;
 
 function getRedisConfig() {
-  const url = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL || '';
-  const token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN || '';
+  let url = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL || '';
+  let token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN || '';
+  if (!url || !token) {
+    for (const [k, v] of Object.entries(process.env)) {
+      if (!v) continue;
+      if (!url && (k.endsWith('_REST_API_URL') || k.endsWith('_REST_URL'))) {
+        const prefix = k.replace(/_REST(_API)?_URL$/, '');
+        const matchTok = process.env[`${prefix}_REST_API_TOKEN`] || process.env[`${prefix}_REST_TOKEN`];
+        if (matchTok) {
+          url = v;
+          token = matchTok;
+          break;
+        }
+      }
+    }
+  }
   return url && token ? { url: url.replace(/\/+$/, ''), token } : null;
 }
 
