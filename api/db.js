@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const BUNDLED_DB_PATH = path.resolve(__dirname, '../data/db.json');
 const DATA_DIR = process.env.VERCEL ? '/tmp/linkme-data' : path.resolve(__dirname, '../data');
 const DB_PATH = path.join(DATA_DIR, 'db.json');
 
@@ -339,18 +340,37 @@ function createSeedData() {
 
 let cache = null;
 
+function normalizeUploadUrls(db) {
+  if (!db || !Array.isArray(db.sites)) return db;
+  const fix = (u) => (typeof u === 'string' ? u.replace(/^https?:\/\/localhost:\d+\/uploads\//, '/uploads/') : u);
+  for (const s of db.sites) {
+    s.avatarUrl = fix(s.avatarUrl);
+    if (s.theme?.bgImage) s.theme.bgImage = fix(s.theme.bgImage);
+    for (const b of s.blocks || []) {
+      if (b.thumbnailUrl) b.thumbnailUrl = fix(b.thumbnailUrl);
+      if (b.imageUrl) b.imageUrl = fix(b.imageUrl);
+    }
+  }
+  return db;
+}
+
 export function loadDB() {
   if (cache) return cache;
   if (!fs.existsSync(DATA_DIR)) {
     fs.mkdirSync(DATA_DIR, { recursive: true });
   }
   if (!fs.existsSync(DB_PATH)) {
+    if (process.env.VERCEL && fs.existsSync(BUNDLED_DB_PATH)) {
+      cache = normalizeUploadUrls(JSON.parse(fs.readFileSync(BUNDLED_DB_PATH, 'utf8')));
+      saveDB(cache);
+      return cache;
+    }
     cache = createSeedData();
     saveDB(cache);
     return cache;
   }
   const raw = fs.readFileSync(DB_PATH, 'utf8');
-  cache = JSON.parse(raw);
+  cache = normalizeUploadUrls(JSON.parse(raw));
   if (!Array.isArray(cache.tokens)) {
     cache.tokens = [];
     saveDB(cache);

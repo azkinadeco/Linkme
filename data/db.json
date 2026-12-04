@@ -1,0 +1,6022 @@
+{
+  "meta": {
+    "version": 1,
+    "tokenSecret": "06c17238754a0f33f8b1868c45303bcfead5284bb56239cb660f4e0573f275c1",
+    "createdAt": "2026-12-04T05:55:57.284Z"
+  },
+  "admin": {
+    "username": "admin",
+    "passwordHash": "ef7525cd302111a8eb955e6901ab1605:1a6e06c4e732490cdacb59e74016783d090af12deb54c63678e35780919a6a16ef5060b069ca1b856f1b0cabaf59d017633d7bba0ba93d783e99852442c23e52",
+    "displayName": "Owner Link Me"
+  },
+  "sites": [
+    {
+      "id": "site_aura_studio",
+      "slug": "bubu-balloon",
+      "name": "Bubu Balloon Party",
+      "bio": "Balloon Decor | Birthday | Aqiqah | Khitan | Dll",
+      "category": "Creative Agency",
+      "statusText": "Accepting All Projects",
+      "verified": true,
+      "published": true,
+      "showBranding": true,
+      "avatarEmoji": "✦",
+      "avatarUrl": "http://localhost:7300/uploads/img_232ca42df517.png",
+      "theme": {
+        "preset": "soft-pastel"
+      },
+      "socials": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/dekor.balon_malang"
+        },
+        {
+          "platform": "website",
+          "url": "https://bububalloon.vercel.app"
+        },
+        {
+          "platform": "whatsapp",
+          "url": "https://api.whatsapp.com/send/?phone=6285122997943&text=Bubu+Balloon+aku+mau+pesan+dekorasi+.+.+."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "blk_mx8lwlhm",
+          "type": "whatsapp",
+          "active": true,
+          "order": 0,
+          "title": "Whatsapp",
+          "subtitle": "Admin Malang",
+          "phone": "6285122997943",
+          "message": "Bubu Balloon aku mau pesan dekorasi . . ."
+        },
+        {
+          "id": "blk_mx8lz74i",
+          "type": "link",
+          "active": true,
+          "order": 1,
+          "title": "2D Design Generator",
+          "subtitle": "Kamu bisa design dekorasimu sendiri disini!",
+          "url": "https://bububalloon.vercel.app/?studio=1",
+          "icon": " 🔗",
+          "thumbnailUrl": "http://localhost:7300/uploads/img_880bb414829b.png"
+        }
+      ],
+      "createdAt": "2026-12-04T05:55:57.284Z",
+      "updatedAt": "2026-12-04T07:08:26.928Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev_5d7a00e65a06",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-21T01:07:51.661Z"
+    },
+    {
+      "id": "ev_63bb93774d27",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-21T01:07:51.661Z"
+    },
+    {
+      "id": "ev_59ae6ae4b9c6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-21T01:26:59.325Z"
+    },
+    {
+      "id": "ev_d357da520a5b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-20T21:25:08.804Z"
+    },
+    {
+      "id": "ev_5248683bb8df",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-20T21:25:08.804Z"
+    },
+    {
+      "id": "ev_7ce9c41ae872",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-21T05:16:21.117Z"
+    },
+    {
+      "id": "ev_67344b1f5d71",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-20T21:07:08.864Z"
+    },
+    {
+      "id": "ev_c3656bdca8ab",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-20T21:07:08.864Z"
+    },
+    {
+      "id": "ev_2dff752735b4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-20T21:00:31.528Z"
+    },
+    {
+      "id": "ev_c2a135e4aa0b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-21T04:00:31.086Z"
+    },
+    {
+      "id": "ev_61673ca4b26e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-21T04:00:31.086Z"
+    },
+    {
+      "id": "ev_53f66aa86401",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-20T19:07:15.219Z"
+    },
+    {
+      "id": "ev_049266041241",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-21T05:51:53.332Z"
+    },
+    {
+      "id": "ev_3dd6998540f1",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-21T05:51:53.332Z"
+    },
+    {
+      "id": "ev_b9d425315ff6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-21T03:32:00.918Z"
+    },
+    {
+      "id": "ev_b80d7efdaafe",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-21T03:25:36.791Z"
+    },
+    {
+      "id": "ev_a8bf508328d1",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-21T03:25:36.791Z"
+    },
+    {
+      "id": "ev_0c8b709768ca",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-20T18:29:38.190Z"
+    },
+    {
+      "id": "ev_db602cfefd8a",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-21T00:57:11.867Z"
+    },
+    {
+      "id": "ev_ae517fd75f03",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-21T00:57:11.867Z"
+    },
+    {
+      "id": "ev_75169b4a7ac3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-20T18:21:59.919Z"
+    },
+    {
+      "id": "ev_e1ff2de85786",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-20T21:45:29.364Z"
+    },
+    {
+      "id": "ev_4392f6fd17bd",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-20T21:45:29.364Z"
+    },
+    {
+      "id": "ev_350e69fef557",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-20T20:10:16.973Z"
+    },
+    {
+      "id": "ev_2a5f48f4dbe2",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-20T23:49:04.231Z"
+    },
+    {
+      "id": "ev_865fcfcd2c13",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-20T23:49:04.231Z"
+    },
+    {
+      "id": "ev_060f65bd5b4b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-21T03:11:57.356Z"
+    },
+    {
+      "id": "ev_19e5ae7b5d28",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-22T02:05:10.350Z"
+    },
+    {
+      "id": "ev_8b41a2ef1fae",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-22T02:05:10.350Z"
+    },
+    {
+      "id": "ev_6f4a1b69765d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-21T23:35:45.640Z"
+    },
+    {
+      "id": "ev_54a247f73a25",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-21T21:09:18.978Z"
+    },
+    {
+      "id": "ev_b499f6108a58",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-21T21:09:18.978Z"
+    },
+    {
+      "id": "ev_74ddb90d76f8",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-22T04:36:16.103Z"
+    },
+    {
+      "id": "ev_a6e5cf49e03a",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-22T03:46:49.283Z"
+    },
+    {
+      "id": "ev_98ad7bba5cb0",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-22T03:46:49.283Z"
+    },
+    {
+      "id": "ev_cbe1db36cf88",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-22T03:54:12.838Z"
+    },
+    {
+      "id": "ev_d28e0401a613",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-22T03:50:12.699Z"
+    },
+    {
+      "id": "ev_13a3bdc72cf0",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-22T03:50:12.699Z"
+    },
+    {
+      "id": "ev_e10cd167dd00",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-21T21:55:34.061Z"
+    },
+    {
+      "id": "ev_c076e4ce012d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-22T01:50:26.236Z"
+    },
+    {
+      "id": "ev_b02e5651fea4",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-22T01:50:26.236Z"
+    },
+    {
+      "id": "ev_ddfb268db298",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-22T01:36:26.952Z"
+    },
+    {
+      "id": "ev_1ad6f25d3e6e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-22T04:01:08.479Z"
+    },
+    {
+      "id": "ev_711fc76a662d",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-22T04:01:08.479Z"
+    },
+    {
+      "id": "ev_57a0f852716e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-21T22:47:16.685Z"
+    },
+    {
+      "id": "ev_6899c813b32f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-22T02:57:38.692Z"
+    },
+    {
+      "id": "ev_a03e000f7e9b",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-22T02:57:38.692Z"
+    },
+    {
+      "id": "ev_c08549f7e913",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-21T19:11:30.301Z"
+    },
+    {
+      "id": "ev_3da59f749c34",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-21T23:16:04.486Z"
+    },
+    {
+      "id": "ev_63cf1d8225bb",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-21T23:16:04.486Z"
+    },
+    {
+      "id": "ev_1d91c57de65d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-22T01:16:09.481Z"
+    },
+    {
+      "id": "ev_b711787f6c70",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-22T01:52:59.943Z"
+    },
+    {
+      "id": "ev_e80435fe43a8",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-22T01:52:59.943Z"
+    },
+    {
+      "id": "ev_e35e7e8501f6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-22T03:19:23.093Z"
+    },
+    {
+      "id": "ev_023b49836878",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-21T22:23:53.751Z"
+    },
+    {
+      "id": "ev_c3744c8c7827",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-21T22:23:53.751Z"
+    },
+    {
+      "id": "ev_9ecdd222189b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-21T22:32:17.563Z"
+    },
+    {
+      "id": "ev_61d02b238c23",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-22T21:46:26.665Z"
+    },
+    {
+      "id": "ev_55c0c193e49a",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-22T21:46:26.665Z"
+    },
+    {
+      "id": "ev_4fa7223fdd9d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-22T19:32:33.837Z"
+    },
+    {
+      "id": "ev_b4737d224e8f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-23T02:16:37.373Z"
+    },
+    {
+      "id": "ev_95b06cb70809",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-23T02:16:37.373Z"
+    },
+    {
+      "id": "ev_4dbb6e9a9392",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-23T00:14:27.791Z"
+    },
+    {
+      "id": "ev_b063f4bfece2",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-22T23:35:26.803Z"
+    },
+    {
+      "id": "ev_3875f8e0073a",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-22T23:35:26.803Z"
+    },
+    {
+      "id": "ev_6bd13b0b5cb0",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-23T01:41:09.812Z"
+    },
+    {
+      "id": "ev_98ee11f83ada",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-23T00:33:14.613Z"
+    },
+    {
+      "id": "ev_addc6329aa98",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-23T00:33:14.613Z"
+    },
+    {
+      "id": "ev_d3b5bf48930b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-22T22:57:10.308Z"
+    },
+    {
+      "id": "ev_f9090c1c5847",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-22T23:18:22.408Z"
+    },
+    {
+      "id": "ev_750d353c17eb",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-22T23:18:22.408Z"
+    },
+    {
+      "id": "ev_d02e5e570380",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-22T23:14:17.362Z"
+    },
+    {
+      "id": "ev_3484e00ada6b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-23T01:56:44.000Z"
+    },
+    {
+      "id": "ev_4b84c221d1b3",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-23T01:56:44.000Z"
+    },
+    {
+      "id": "ev_6b653023a84e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-22T20:58:56.125Z"
+    },
+    {
+      "id": "ev_bd273fc08774",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-23T01:11:37.309Z"
+    },
+    {
+      "id": "ev_12b0aea93f09",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-23T01:11:37.309Z"
+    },
+    {
+      "id": "ev_aa7f481fdeba",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-22T19:07:49.935Z"
+    },
+    {
+      "id": "ev_ab3580ae0722",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-22T22:27:01.110Z"
+    },
+    {
+      "id": "ev_f734e36df572",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-22T22:27:01.110Z"
+    },
+    {
+      "id": "ev_19f7c77f0b32",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-23T01:58:34.913Z"
+    },
+    {
+      "id": "ev_fe5759b3504e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-22T23:21:55.221Z"
+    },
+    {
+      "id": "ev_e94af7032004",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-22T23:21:55.221Z"
+    },
+    {
+      "id": "ev_391d8e436876",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-22T23:01:34.322Z"
+    },
+    {
+      "id": "ev_b79a7a48323f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-23T05:50:27.740Z"
+    },
+    {
+      "id": "ev_1722e330a242",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-23T05:50:27.740Z"
+    },
+    {
+      "id": "ev_fb7c68ce9237",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-23T04:21:08.240Z"
+    },
+    {
+      "id": "ev_44162b1cb472",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-23T02:49:17.314Z"
+    },
+    {
+      "id": "ev_c2b0c81097a0",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-23T02:49:17.314Z"
+    },
+    {
+      "id": "ev_3f1b9c42e9e3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-22T18:44:40.964Z"
+    },
+    {
+      "id": "ev_bc331cb30aa9",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-23T20:33:29.656Z"
+    },
+    {
+      "id": "ev_3589782385a8",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-23T20:33:29.656Z"
+    },
+    {
+      "id": "ev_c9dce26e4cf5",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-24T04:09:12.158Z"
+    },
+    {
+      "id": "ev_d49137b754ca",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-23T19:00:20.334Z"
+    },
+    {
+      "id": "ev_38fe36ca06a6",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-23T19:00:20.334Z"
+    },
+    {
+      "id": "ev_5f6cf935d694",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-23T22:58:28.953Z"
+    },
+    {
+      "id": "ev_b19c0b2c7338",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-24T00:32:10.233Z"
+    },
+    {
+      "id": "ev_f2c9cc92c139",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-24T00:32:10.233Z"
+    },
+    {
+      "id": "ev_518bee69cc1b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-23T22:21:41.361Z"
+    },
+    {
+      "id": "ev_5dee7ab05783",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-23T19:25:11.871Z"
+    },
+    {
+      "id": "ev_10885c582077",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-23T19:25:11.871Z"
+    },
+    {
+      "id": "ev_ecf99f4dedbf",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-23T21:24:09.805Z"
+    },
+    {
+      "id": "ev_e9ceb542249e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-23T21:51:36.364Z"
+    },
+    {
+      "id": "ev_55e969f7bb4e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-23T21:51:36.364Z"
+    },
+    {
+      "id": "ev_5d44129e568c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-24T02:42:40.689Z"
+    },
+    {
+      "id": "ev_4ab3beed490b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-23T19:22:34.333Z"
+    },
+    {
+      "id": "ev_b7f202cf4979",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-23T19:22:34.333Z"
+    },
+    {
+      "id": "ev_1e11cb480e0a",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-24T00:22:11.983Z"
+    },
+    {
+      "id": "ev_a37be2051c86",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-23T19:42:47.846Z"
+    },
+    {
+      "id": "ev_05b7392c5f7d",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-23T19:42:47.846Z"
+    },
+    {
+      "id": "ev_335b3af0301c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-23T20:25:58.782Z"
+    },
+    {
+      "id": "ev_c2a1af76f792",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-24T02:33:17.415Z"
+    },
+    {
+      "id": "ev_438543cedb84",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-24T02:33:17.415Z"
+    },
+    {
+      "id": "ev_f991aedc2602",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-24T04:11:13.042Z"
+    },
+    {
+      "id": "ev_ea01af085147",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-24T04:54:27.585Z"
+    },
+    {
+      "id": "ev_5b66caa9896b",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-24T04:54:27.585Z"
+    },
+    {
+      "id": "ev_a8714d9077b5",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-24T00:00:45.591Z"
+    },
+    {
+      "id": "ev_2c4dca8c9124",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-24T01:05:13.561Z"
+    },
+    {
+      "id": "ev_2af70b0b981a",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-24T01:05:13.561Z"
+    },
+    {
+      "id": "ev_13fb5506d9e3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-23T23:17:27.289Z"
+    },
+    {
+      "id": "ev_ddfd45d5a30b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-24T02:58:13.771Z"
+    },
+    {
+      "id": "ev_93627c1c55b9",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-24T02:58:13.771Z"
+    },
+    {
+      "id": "ev_1b10e244b9ac",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-24T03:04:21.569Z"
+    },
+    {
+      "id": "ev_ace97722b520",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-24T02:20:01.425Z"
+    },
+    {
+      "id": "ev_a64a09f1ae79",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-24T02:20:01.425Z"
+    },
+    {
+      "id": "ev_69d9b70ba981",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-23T21:18:38.486Z"
+    },
+    {
+      "id": "ev_7297b01c8763",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-24T19:23:19.616Z"
+    },
+    {
+      "id": "ev_9e4a58268e1c",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-24T19:23:19.616Z"
+    },
+    {
+      "id": "ev_f8ecd8e7cbe0",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-24T21:17:06.705Z"
+    },
+    {
+      "id": "ev_f43a93e239ff",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-24T18:08:53.068Z"
+    },
+    {
+      "id": "ev_e3ce69fc9b1a",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-24T18:08:53.068Z"
+    },
+    {
+      "id": "ev_40fb912e89f1",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-25T02:54:52.027Z"
+    },
+    {
+      "id": "ev_eb0178858747",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-25T01:30:40.958Z"
+    },
+    {
+      "id": "ev_d2a9d37224fa",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-25T01:30:40.958Z"
+    },
+    {
+      "id": "ev_2dfd327dd969",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-25T04:30:05.130Z"
+    },
+    {
+      "id": "ev_08fa2f3717de",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-24T23:24:48.598Z"
+    },
+    {
+      "id": "ev_d4aa8d2c2bca",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-24T23:24:48.598Z"
+    },
+    {
+      "id": "ev_f5a110ed7f8e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-24T21:49:48.684Z"
+    },
+    {
+      "id": "ev_ae8ce702bc89",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-24T18:38:30.741Z"
+    },
+    {
+      "id": "ev_62469b5110a3",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-24T18:38:30.741Z"
+    },
+    {
+      "id": "ev_41c934675ac5",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-25T04:41:51.033Z"
+    },
+    {
+      "id": "ev_813329205c08",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-24T18:27:07.211Z"
+    },
+    {
+      "id": "ev_633dbbeec672",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-24T18:27:07.211Z"
+    },
+    {
+      "id": "ev_3dbe81c2461d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-24T21:19:37.696Z"
+    },
+    {
+      "id": "ev_11ed997592cc",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-25T02:00:51.482Z"
+    },
+    {
+      "id": "ev_e83c0964d4fc",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-25T02:00:51.482Z"
+    },
+    {
+      "id": "ev_b554f6782259",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-25T02:49:00.900Z"
+    },
+    {
+      "id": "ev_5ae01b8905b1",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-25T02:39:02.943Z"
+    },
+    {
+      "id": "ev_26a61c0eb0e5",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-25T02:39:02.943Z"
+    },
+    {
+      "id": "ev_b267b9b4a6ca",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-24T19:34:14.914Z"
+    },
+    {
+      "id": "ev_092cb3444dc4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-25T05:21:36.850Z"
+    },
+    {
+      "id": "ev_d2e211db313a",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-25T05:21:36.850Z"
+    },
+    {
+      "id": "ev_77c772eebac3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-24T19:13:38.064Z"
+    },
+    {
+      "id": "ev_2b084e972420",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-25T04:06:06.034Z"
+    },
+    {
+      "id": "ev_badce5b65e11",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-25T04:06:06.034Z"
+    },
+    {
+      "id": "ev_7a74549b9c65",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-24T21:26:46.383Z"
+    },
+    {
+      "id": "ev_1d427a9ff063",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-25T04:37:51.425Z"
+    },
+    {
+      "id": "ev_86daeb2389c8",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-25T04:37:51.425Z"
+    },
+    {
+      "id": "ev_3be83d620cad",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-25T02:05:12.986Z"
+    },
+    {
+      "id": "ev_3b0fb3ca2dd2",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-24T18:34:28.117Z"
+    },
+    {
+      "id": "ev_574a477b11f8",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-24T18:34:28.117Z"
+    },
+    {
+      "id": "ev_268ed6df3df5",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-25T01:29:42.291Z"
+    },
+    {
+      "id": "ev_230dd92cfc6b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-25T04:17:02.187Z"
+    },
+    {
+      "id": "ev_ac4b794c9669",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-25T04:17:02.187Z"
+    },
+    {
+      "id": "ev_a3cc4ec0f919",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-24T21:32:57.005Z"
+    },
+    {
+      "id": "ev_ed273e6d4331",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-26T04:22:58.982Z"
+    },
+    {
+      "id": "ev_3851043b091c",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-26T04:22:58.982Z"
+    },
+    {
+      "id": "ev_9536f3d9f65d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-25T21:49:50.600Z"
+    },
+    {
+      "id": "ev_526a0647147f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-25T18:18:37.102Z"
+    },
+    {
+      "id": "ev_7633ddb0a1fe",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-25T18:18:37.102Z"
+    },
+    {
+      "id": "ev_e0bf5c316f50",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-26T03:52:44.880Z"
+    },
+    {
+      "id": "ev_b18a405e0512",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-25T19:56:08.436Z"
+    },
+    {
+      "id": "ev_2af89704ac8a",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-25T19:56:08.436Z"
+    },
+    {
+      "id": "ev_f383b40c47a0",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-25T18:33:50.660Z"
+    },
+    {
+      "id": "ev_15385737a45e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-26T04:56:20.929Z"
+    },
+    {
+      "id": "ev_3a538921ce9f",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-26T04:56:20.929Z"
+    },
+    {
+      "id": "ev_01c0a8f178e5",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-26T01:31:18.373Z"
+    },
+    {
+      "id": "ev_50b32b27f8fe",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-25T18:27:30.943Z"
+    },
+    {
+      "id": "ev_9ef00d7f62f5",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-25T18:27:30.943Z"
+    },
+    {
+      "id": "ev_9f233e81a27a",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-25T20:37:57.128Z"
+    },
+    {
+      "id": "ev_25a9b941a08f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-26T02:01:47.377Z"
+    },
+    {
+      "id": "ev_9dc6e27fc1e6",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-26T02:01:47.377Z"
+    },
+    {
+      "id": "ev_43c946dfc19e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-25T20:10:39.732Z"
+    },
+    {
+      "id": "ev_b6d0fb6d8226",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-25T18:20:04.047Z"
+    },
+    {
+      "id": "ev_417a8e79eda8",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-25T18:20:04.047Z"
+    },
+    {
+      "id": "ev_a104fb9ea4ef",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-26T03:46:53.596Z"
+    },
+    {
+      "id": "ev_69b8051e521b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-26T02:18:17.247Z"
+    },
+    {
+      "id": "ev_976125353e15",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-26T02:18:17.247Z"
+    },
+    {
+      "id": "ev_2de5fc63ef75",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-25T21:22:27.628Z"
+    },
+    {
+      "id": "ev_2f8371de2750",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-26T04:59:04.572Z"
+    },
+    {
+      "id": "ev_a4cf2871a425",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-26T04:59:04.572Z"
+    },
+    {
+      "id": "ev_2711a73badde",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-25T22:26:35.628Z"
+    },
+    {
+      "id": "ev_089cc02d762b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-26T04:04:30.479Z"
+    },
+    {
+      "id": "ev_f06d239a8dc9",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-26T04:04:30.479Z"
+    },
+    {
+      "id": "ev_e05ddd3ae285",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-25T22:58:00.816Z"
+    },
+    {
+      "id": "ev_b479da0e9263",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-26T02:19:48.922Z"
+    },
+    {
+      "id": "ev_d5f694312ee8",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-26T02:19:48.922Z"
+    },
+    {
+      "id": "ev_2c1ca4119672",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-25T18:46:15.131Z"
+    },
+    {
+      "id": "ev_3205567a8f9b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-26T01:21:55.711Z"
+    },
+    {
+      "id": "ev_1f65bb855706",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-26T01:21:55.711Z"
+    },
+    {
+      "id": "ev_0c147bc5d7be",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-25T23:12:50.786Z"
+    },
+    {
+      "id": "ev_0df0f4b1e361",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-25T19:42:29.245Z"
+    },
+    {
+      "id": "ev_1b70d73be1b8",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-25T19:42:29.245Z"
+    },
+    {
+      "id": "ev_451f24911c55",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-26T01:26:09.664Z"
+    },
+    {
+      "id": "ev_4b7ad9650fdd",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-25T23:16:07.695Z"
+    },
+    {
+      "id": "ev_a4bd24def95e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-25T23:16:07.695Z"
+    },
+    {
+      "id": "ev_faaf601c1f63",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-25T20:26:08.100Z"
+    },
+    {
+      "id": "ev_af31fa0a6b07",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-26T19:39:05.680Z"
+    },
+    {
+      "id": "ev_2359a3254d53",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-26T19:39:05.680Z"
+    },
+    {
+      "id": "ev_ef576ae5804c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-27T04:28:57.775Z"
+    },
+    {
+      "id": "ev_36398d965e65",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-26T22:16:37.787Z"
+    },
+    {
+      "id": "ev_d93cd7302d3d",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-26T22:16:37.787Z"
+    },
+    {
+      "id": "ev_c81984c7ee2e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-27T01:48:14.245Z"
+    },
+    {
+      "id": "ev_f056b837fe0b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-26T18:26:50.747Z"
+    },
+    {
+      "id": "ev_e4aa75e06df8",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-26T18:26:50.747Z"
+    },
+    {
+      "id": "ev_f04d43808493",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-26T20:00:48.683Z"
+    },
+    {
+      "id": "ev_4bb12e7b0fb3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-26T20:46:13.514Z"
+    },
+    {
+      "id": "ev_643e702d4499",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-26T20:46:13.514Z"
+    },
+    {
+      "id": "ev_2f1ec94ccb26",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-27T01:30:58.404Z"
+    },
+    {
+      "id": "ev_6cc096210908",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-27T05:27:10.802Z"
+    },
+    {
+      "id": "ev_337c980d93e6",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-27T05:27:10.802Z"
+    },
+    {
+      "id": "ev_b9432e898b40",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-27T03:23:10.878Z"
+    },
+    {
+      "id": "ev_8d5afbc6e962",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-27T02:04:28.572Z"
+    },
+    {
+      "id": "ev_80fed2bb6bec",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-27T02:04:28.572Z"
+    },
+    {
+      "id": "ev_145e72b5890c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-26T20:57:26.227Z"
+    },
+    {
+      "id": "ev_85517a1b95f8",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-27T05:48:11.368Z"
+    },
+    {
+      "id": "ev_c24c28a519b2",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-27T05:48:11.368Z"
+    },
+    {
+      "id": "ev_3b83c2b44cee",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-26T22:01:13.638Z"
+    },
+    {
+      "id": "ev_1253f3bfd7aa",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-27T02:07:50.641Z"
+    },
+    {
+      "id": "ev_49f26769952f",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-27T02:07:50.641Z"
+    },
+    {
+      "id": "ev_a73d5309ee70",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-27T03:55:25.780Z"
+    },
+    {
+      "id": "ev_ffc384192a5d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-27T03:00:23.117Z"
+    },
+    {
+      "id": "ev_76bbce70c290",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-27T03:00:23.117Z"
+    },
+    {
+      "id": "ev_09667615ccad",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-27T05:50:50.971Z"
+    },
+    {
+      "id": "ev_31d30db6b7d4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-27T01:05:45.705Z"
+    },
+    {
+      "id": "ev_eb6a63e41580",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-27T01:05:45.705Z"
+    },
+    {
+      "id": "ev_3ecf6babeb2e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-26T21:36:12.467Z"
+    },
+    {
+      "id": "ev_79ecca15ac5b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-27T01:21:25.507Z"
+    },
+    {
+      "id": "ev_e912c4637300",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-27T01:21:25.507Z"
+    },
+    {
+      "id": "ev_93683bfda606",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-26T22:34:33.492Z"
+    },
+    {
+      "id": "ev_ac96e526d48b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-26T19:45:05.517Z"
+    },
+    {
+      "id": "ev_efae4741ba07",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-26T19:45:05.517Z"
+    },
+    {
+      "id": "ev_5e302cd2f615",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-27T03:15:32.454Z"
+    },
+    {
+      "id": "ev_d06547ae5ae3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-27T03:57:31.451Z"
+    },
+    {
+      "id": "ev_c6825063b8bf",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-27T03:57:31.451Z"
+    },
+    {
+      "id": "ev_8f0f2d52eb17",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-26T19:40:06.519Z"
+    },
+    {
+      "id": "ev_624ece7c2ad4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-27T01:02:30.705Z"
+    },
+    {
+      "id": "ev_a197331930ce",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-11-27T01:02:30.705Z"
+    },
+    {
+      "id": "ev_61c293776d6a",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-11-26T23:38:36.721Z"
+    },
+    {
+      "id": "ev_b0cda35f417a",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-26T20:58:59.690Z"
+    },
+    {
+      "id": "ev_46aba626a02c",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-26T20:58:59.690Z"
+    },
+    {
+      "id": "ev_3564968155ac",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-27T05:11:22.640Z"
+    },
+    {
+      "id": "ev_2f17b78c18dd",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-28T05:15:52.062Z"
+    },
+    {
+      "id": "ev_350090ba7d2c",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-28T05:15:52.062Z"
+    },
+    {
+      "id": "ev_76e6b30435a2",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-28T01:12:44.546Z"
+    },
+    {
+      "id": "ev_cab7701c8279",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-27T19:14:20.373Z"
+    },
+    {
+      "id": "ev_7f2db04b1c17",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-27T19:14:20.373Z"
+    },
+    {
+      "id": "ev_9b89f2648e43",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-27T21:58:52.925Z"
+    },
+    {
+      "id": "ev_d4cf7bed9de8",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-28T04:16:58.315Z"
+    },
+    {
+      "id": "ev_c0c2d601dae7",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-28T04:16:58.315Z"
+    },
+    {
+      "id": "ev_28db0c4d8ac7",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-28T05:40:23.079Z"
+    },
+    {
+      "id": "ev_68ec0a93487b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-28T02:40:52.697Z"
+    },
+    {
+      "id": "ev_686a7b2c7b5a",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-28T02:40:52.697Z"
+    },
+    {
+      "id": "ev_a32395a398e2",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-27T19:27:33.160Z"
+    },
+    {
+      "id": "ev_0b8f8045b9eb",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-28T04:12:06.657Z"
+    },
+    {
+      "id": "ev_3757bc137903",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-28T04:12:06.657Z"
+    },
+    {
+      "id": "ev_dc3fb120dd13",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-27T19:23:24.786Z"
+    },
+    {
+      "id": "ev_dbd97215126e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-27T23:22:08.461Z"
+    },
+    {
+      "id": "ev_be5e78b7569a",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-27T23:22:08.461Z"
+    },
+    {
+      "id": "ev_5af72198921c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-27T20:55:25.104Z"
+    },
+    {
+      "id": "ev_828af4e1afae",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-28T02:28:18.715Z"
+    },
+    {
+      "id": "ev_4690056fa3be",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-28T02:28:18.715Z"
+    },
+    {
+      "id": "ev_0f307cd7750b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-28T01:38:41.779Z"
+    },
+    {
+      "id": "ev_e876552f283e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-28T05:49:50.043Z"
+    },
+    {
+      "id": "ev_6fa940e0778f",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-28T05:49:50.043Z"
+    },
+    {
+      "id": "ev_b602199fbd6d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-27T19:19:09.068Z"
+    },
+    {
+      "id": "ev_c16634198de4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-27T23:36:23.880Z"
+    },
+    {
+      "id": "ev_035e83a3ea77",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-27T23:36:23.880Z"
+    },
+    {
+      "id": "ev_506df64ffc5d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-27T18:45:01.672Z"
+    },
+    {
+      "id": "ev_3f3e05016681",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-28T01:26:07.438Z"
+    },
+    {
+      "id": "ev_bedbd622cbee",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-28T01:26:07.438Z"
+    },
+    {
+      "id": "ev_208dbf3e4945",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-27T23:42:14.889Z"
+    },
+    {
+      "id": "ev_c4acb2f00173",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-28T04:42:01.129Z"
+    },
+    {
+      "id": "ev_d2677e5ea13f",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-28T04:42:01.129Z"
+    },
+    {
+      "id": "ev_fa0a75a6dfe8",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-28T05:10:03.733Z"
+    },
+    {
+      "id": "ev_8ddaf4857fc5",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-27T22:49:05.662Z"
+    },
+    {
+      "id": "ev_03c05a4f373f",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-27T22:49:05.662Z"
+    },
+    {
+      "id": "ev_4f7f20d8b9ac",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-27T20:12:08.906Z"
+    },
+    {
+      "id": "ev_cf406c9f6d73",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-28T03:36:39.975Z"
+    },
+    {
+      "id": "ev_a1578d84f4e4",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-28T03:36:39.975Z"
+    },
+    {
+      "id": "ev_da7c47bcd307",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-27T20:47:22.386Z"
+    },
+    {
+      "id": "ev_6bc13cb9cfb8",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-28T03:47:08.892Z"
+    },
+    {
+      "id": "ev_ce8dd0928ff6",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-28T03:47:08.892Z"
+    },
+    {
+      "id": "ev_e5bfc9d22705",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-11-28T02:42:07.007Z"
+    },
+    {
+      "id": "ev_522e83f1d85e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-28T05:37:35.669Z"
+    },
+    {
+      "id": "ev_c6e0212e9f7f",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-11-28T05:37:35.669Z"
+    },
+    {
+      "id": "ev_cb1c73d380a4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-27T23:29:53.664Z"
+    },
+    {
+      "id": "ev_72dfa1ad364e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-27T19:16:08.490Z"
+    },
+    {
+      "id": "ev_8c6e9ce8a813",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-27T19:16:08.490Z"
+    },
+    {
+      "id": "ev_f7e117e90aa6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-27T22:08:47.250Z"
+    },
+    {
+      "id": "ev_1a3aae39a5fb",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-29T03:56:08.927Z"
+    },
+    {
+      "id": "ev_c732d1f0f8ce",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-29T03:56:08.927Z"
+    },
+    {
+      "id": "ev_3429aa359e4e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-29T02:51:22.072Z"
+    },
+    {
+      "id": "ev_71484bd8f99c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-29T02:15:59.311Z"
+    },
+    {
+      "id": "ev_725bf9444832",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-29T02:15:59.311Z"
+    },
+    {
+      "id": "ev_947c60f85cb3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-28T22:41:50.223Z"
+    },
+    {
+      "id": "ev_67ce4a2849c3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-28T18:38:06.684Z"
+    },
+    {
+      "id": "ev_9ca36f159ccf",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-28T18:38:06.684Z"
+    },
+    {
+      "id": "ev_3e1b9d61910b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-28T21:32:09.755Z"
+    },
+    {
+      "id": "ev_9cc073d92b1a",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-28T18:35:59.176Z"
+    },
+    {
+      "id": "ev_35a2c869f982",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-28T18:35:59.176Z"
+    },
+    {
+      "id": "ev_3d6eb3b37525",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-28T22:20:19.027Z"
+    },
+    {
+      "id": "ev_d3ff7192084f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T01:22:08.388Z"
+    },
+    {
+      "id": "ev_61c776812cef",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T01:22:08.388Z"
+    },
+    {
+      "id": "ev_2ef679a29973",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-28T20:07:01.997Z"
+    },
+    {
+      "id": "ev_369eac4a8aa1",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-28T19:12:24.967Z"
+    },
+    {
+      "id": "ev_1877995f7eeb",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-28T19:12:24.967Z"
+    },
+    {
+      "id": "ev_75f779a50dd3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-29T05:26:58.459Z"
+    },
+    {
+      "id": "ev_6e354d25335c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-29T01:08:38.944Z"
+    },
+    {
+      "id": "ev_2cb1d00638f2",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-29T01:08:38.944Z"
+    },
+    {
+      "id": "ev_b67111165582",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T04:30:43.927Z"
+    },
+    {
+      "id": "ev_df5ff83ba25b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-28T18:26:07.713Z"
+    },
+    {
+      "id": "ev_27f30674e47e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-28T18:26:07.713Z"
+    },
+    {
+      "id": "ev_375e7ce76ef2",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-28T20:30:31.040Z"
+    },
+    {
+      "id": "ev_3f3816b10ccc",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-28T20:59:52.785Z"
+    },
+    {
+      "id": "ev_fd213a2be7e4",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-28T20:59:52.785Z"
+    },
+    {
+      "id": "ev_c78269674549",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-28T20:22:43.045Z"
+    },
+    {
+      "id": "ev_bc3b15aaf175",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T01:16:21.706Z"
+    },
+    {
+      "id": "ev_906c01bd7298",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T01:16:21.706Z"
+    },
+    {
+      "id": "ev_222d964416de",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-28T18:17:05.570Z"
+    },
+    {
+      "id": "ev_ae27a7ad32ea",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-29T03:28:47.357Z"
+    },
+    {
+      "id": "ev_d9780109a53d",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-29T03:28:47.357Z"
+    },
+    {
+      "id": "ev_72c2f8bc1295",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-28T21:36:29.057Z"
+    },
+    {
+      "id": "ev_7ec15c024651",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-28T20:14:17.189Z"
+    },
+    {
+      "id": "ev_1dc3bc15711d",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-28T20:14:17.189Z"
+    },
+    {
+      "id": "ev_bdd904743427",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T04:14:33.208Z"
+    },
+    {
+      "id": "ev_e03ed1701d17",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-29T04:45:11.379Z"
+    },
+    {
+      "id": "ev_e79e4cf506ac",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-29T04:45:11.379Z"
+    },
+    {
+      "id": "ev_ea4a561574b2",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-29T03:06:47.925Z"
+    },
+    {
+      "id": "ev_c66ad2fe2330",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-29T02:51:06.609Z"
+    },
+    {
+      "id": "ev_1a139141a763",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-29T02:51:06.609Z"
+    },
+    {
+      "id": "ev_e230cf030636",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-28T18:23:53.668Z"
+    },
+    {
+      "id": "ev_005f99594230",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T00:52:57.387Z"
+    },
+    {
+      "id": "ev_3be102aeb098",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T00:52:57.387Z"
+    },
+    {
+      "id": "ev_f0c6dff10aad",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-11-29T03:13:42.973Z"
+    },
+    {
+      "id": "ev_7aa4f66ea066",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-28T19:00:18.806Z"
+    },
+    {
+      "id": "ev_ec60ace0420e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-28T19:00:18.806Z"
+    },
+    {
+      "id": "ev_0dd559eedcc2",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-28T18:08:07.783Z"
+    },
+    {
+      "id": "ev_715a2ca29cb3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-29T02:26:11.075Z"
+    },
+    {
+      "id": "ev_18401150adea",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-29T02:26:11.075Z"
+    },
+    {
+      "id": "ev_830f1d9d474f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T05:16:15.128Z"
+    },
+    {
+      "id": "ev_1a6d290e3dea",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T18:28:41.610Z"
+    },
+    {
+      "id": "ev_98be3c39b167",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T18:28:41.610Z"
+    },
+    {
+      "id": "ev_5868166cb3cd",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-29T22:49:16.895Z"
+    },
+    {
+      "id": "ev_9298ac315476",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-29T19:46:49.788Z"
+    },
+    {
+      "id": "ev_bd73ec3a8302",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-29T19:46:49.788Z"
+    },
+    {
+      "id": "ev_254b28ab6be4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-30T04:02:19.386Z"
+    },
+    {
+      "id": "ev_4e780b4b068f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T02:10:14.233Z"
+    },
+    {
+      "id": "ev_1cf1756f99bb",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T02:10:14.233Z"
+    },
+    {
+      "id": "ev_5eb2ca15305d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T04:52:52.035Z"
+    },
+    {
+      "id": "ev_7bafc854d5e6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-29T23:57:51.429Z"
+    },
+    {
+      "id": "ev_edc0eef3a77f",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-29T23:57:51.429Z"
+    },
+    {
+      "id": "ev_d8e8bd14c390",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-30T02:06:36.067Z"
+    },
+    {
+      "id": "ev_774b6b93f2d4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-29T20:08:04.321Z"
+    },
+    {
+      "id": "ev_c715511a0c57",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-29T20:08:04.321Z"
+    },
+    {
+      "id": "ev_04c10776bbc3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T03:14:04.854Z"
+    },
+    {
+      "id": "ev_3ce537e3ff2f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T05:51:14.285Z"
+    },
+    {
+      "id": "ev_5d254190a792",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T05:51:14.285Z"
+    },
+    {
+      "id": "ev_7bb88fa3f000",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-30T04:17:40.885Z"
+    },
+    {
+      "id": "ev_45bf9145a230",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-30T01:06:09.806Z"
+    },
+    {
+      "id": "ev_e3134f803f74",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-30T01:06:09.806Z"
+    },
+    {
+      "id": "ev_a42a411a7a38",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-29T22:42:44.099Z"
+    },
+    {
+      "id": "ev_881691489cc9",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T04:41:13.498Z"
+    },
+    {
+      "id": "ev_59712c46c34e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T04:41:13.498Z"
+    },
+    {
+      "id": "ev_b1389c97ea73",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T22:31:16.929Z"
+    },
+    {
+      "id": "ev_35012f4395e4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-30T02:55:36.639Z"
+    },
+    {
+      "id": "ev_d59499dde2b4",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-30T02:55:36.639Z"
+    },
+    {
+      "id": "ev_67a5ab70889e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-29T17:59:08.208Z"
+    },
+    {
+      "id": "ev_34a745986ef7",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-30T04:34:17.392Z"
+    },
+    {
+      "id": "ev_cb60e74f689a",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-30T04:34:17.392Z"
+    },
+    {
+      "id": "ev_bbdf24f5be86",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-29T19:22:54.825Z"
+    },
+    {
+      "id": "ev_bc7b6db30e60",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T03:49:56.787Z"
+    },
+    {
+      "id": "ev_cb574e519d03",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T03:49:56.787Z"
+    },
+    {
+      "id": "ev_38a969782633",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-30T00:07:53.190Z"
+    },
+    {
+      "id": "ev_def15130f8af",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-29T22:30:28.671Z"
+    },
+    {
+      "id": "ev_a5edeb1d59b9",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-29T22:30:28.671Z"
+    },
+    {
+      "id": "ev_520a690c7a13",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-29T20:57:21.616Z"
+    },
+    {
+      "id": "ev_a75d91aca13f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T04:21:18.173Z"
+    },
+    {
+      "id": "ev_77de58cbc217",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T04:21:18.173Z"
+    },
+    {
+      "id": "ev_54cc20793d50",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T00:49:17.931Z"
+    },
+    {
+      "id": "ev_59bb324c0803",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-29T23:10:02.181Z"
+    },
+    {
+      "id": "ev_bcd41d3e8b51",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-29T23:10:02.181Z"
+    },
+    {
+      "id": "ev_02fd7d6c30cc",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-30T01:15:25.307Z"
+    },
+    {
+      "id": "ev_b4316e3f486e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-29T22:16:19.403Z"
+    },
+    {
+      "id": "ev_deb0206626b9",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-29T22:16:19.403Z"
+    },
+    {
+      "id": "ev_2f96af49cd4d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-29T19:49:56.767Z"
+    },
+    {
+      "id": "ev_27db8c37caa0",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T21:41:08.630Z"
+    },
+    {
+      "id": "ev_be33c858bd2e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-29T21:41:08.630Z"
+    },
+    {
+      "id": "ev_cf80299ab097",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-29T20:41:54.019Z"
+    },
+    {
+      "id": "ev_39f21f7174b5",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-30T04:33:55.624Z"
+    },
+    {
+      "id": "ev_ff9d3ea023fe",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-30T04:33:55.624Z"
+    },
+    {
+      "id": "ev_9c4588a6ee22",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-11-29T20:12:57.651Z"
+    },
+    {
+      "id": "ev_a1933584c32a",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T03:34:06.399Z"
+    },
+    {
+      "id": "ev_5e5ccaf157c7",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "desktop",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T03:34:06.399Z"
+    },
+    {
+      "id": "ev_1446be134ed6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T01:21:42.904Z"
+    },
+    {
+      "id": "ev_dcc5b7fd8479",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-30T04:21:34.974Z"
+    },
+    {
+      "id": "ev_29a73c19a5f3",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-30T04:21:34.974Z"
+    },
+    {
+      "id": "ev_c7760a64b4a6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-30T23:42:26.854Z"
+    },
+    {
+      "id": "ev_be4f7899165b",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-30T23:42:26.854Z"
+    },
+    {
+      "id": "ev_ee3f232afbfe",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T19:36:41.877Z"
+    },
+    {
+      "id": "ev_a60c84571247",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-01T00:23:14.649Z"
+    },
+    {
+      "id": "ev_79eeb8d687c4",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-01T00:23:14.649Z"
+    },
+    {
+      "id": "ev_7c20a8a752d3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-30T21:25:48.728Z"
+    },
+    {
+      "id": "ev_2b0cba875d81",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-30T20:54:38.867Z"
+    },
+    {
+      "id": "ev_ba571571b9a2",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-30T20:54:38.867Z"
+    },
+    {
+      "id": "ev_13469ddd78e5",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-12-01T02:36:54.790Z"
+    },
+    {
+      "id": "ev_0fe474d193c9",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-01T01:40:54.006Z"
+    },
+    {
+      "id": "ev_425ada5a80bb",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-01T01:40:54.006Z"
+    },
+    {
+      "id": "ev_7a28de245fb7",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T23:21:53.953Z"
+    },
+    {
+      "id": "ev_fd6cce04905c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-01T03:29:15.766Z"
+    },
+    {
+      "id": "ev_7cf3c823562b",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-01T03:29:15.766Z"
+    },
+    {
+      "id": "ev_8c98c2d2ed58",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-01T00:48:02.786Z"
+    },
+    {
+      "id": "ev_955db98a7cf4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-12-01T04:19:57.848Z"
+    },
+    {
+      "id": "ev_c7822cac293b",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-12-01T04:19:57.848Z"
+    },
+    {
+      "id": "ev_faff6ddc0699",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T20:08:55.724Z"
+    },
+    {
+      "id": "ev_cae78817cacd",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T23:07:13.176Z"
+    },
+    {
+      "id": "ev_886bdeed147d",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T23:07:13.176Z"
+    },
+    {
+      "id": "ev_32ff8cc47c4b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-01T02:37:57.207Z"
+    },
+    {
+      "id": "ev_c907be02f496",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-01T03:33:19.407Z"
+    },
+    {
+      "id": "ev_bac2c89933f5",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-01T03:33:19.407Z"
+    },
+    {
+      "id": "ev_19e524d52113",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-12-01T04:47:49.775Z"
+    },
+    {
+      "id": "ev_e70ef5679a2f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T23:30:17.020Z"
+    },
+    {
+      "id": "ev_7b6fb718d49b",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T23:30:17.020Z"
+    },
+    {
+      "id": "ev_c51d1a95d64c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T18:34:38.774Z"
+    },
+    {
+      "id": "ev_1c07728c26c3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-01T02:50:55.286Z"
+    },
+    {
+      "id": "ev_1e3f0b259932",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-01T02:50:55.286Z"
+    },
+    {
+      "id": "ev_5b8c26c6106e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-01T05:08:03.247Z"
+    },
+    {
+      "id": "ev_a3d035ed28f7",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-30T23:52:00.593Z"
+    },
+    {
+      "id": "ev_45d3174be048",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-11-30T23:52:00.593Z"
+    },
+    {
+      "id": "ev_be3482a4d380",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-01T05:12:52.725Z"
+    },
+    {
+      "id": "ev_9017a4a4514d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T19:13:12.211Z"
+    },
+    {
+      "id": "ev_621b2b32b938",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T19:13:12.211Z"
+    },
+    {
+      "id": "ev_0fe9089cd0af",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-30T23:07:05.096Z"
+    },
+    {
+      "id": "ev_6f292d474b9e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-30T22:01:09.351Z"
+    },
+    {
+      "id": "ev_6d335383ee00",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-30T22:01:09.351Z"
+    },
+    {
+      "id": "ev_c8d87982bb8f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-12-01T05:23:36.369Z"
+    },
+    {
+      "id": "ev_0fe5f1a8ebd6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T17:59:02.532Z"
+    },
+    {
+      "id": "ev_b870da674e03",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T17:59:02.532Z"
+    },
+    {
+      "id": "ev_04f237954153",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-01T04:40:13.090Z"
+    },
+    {
+      "id": "ev_209250608589",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-30T17:58:44.586Z"
+    },
+    {
+      "id": "ev_b4e8b0b5b346",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-30T17:58:44.586Z"
+    },
+    {
+      "id": "ev_eb52af8e2cef",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-30T17:57:56.332Z"
+    },
+    {
+      "id": "ev_18367f9ba557",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-12-01T04:02:14.907Z"
+    },
+    {
+      "id": "ev_9090797c0b25",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-12-01T04:02:14.907Z"
+    },
+    {
+      "id": "ev_0b2021c53728",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-01T00:47:35.898Z"
+    },
+    {
+      "id": "ev_ea2b328c36ee",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T20:06:35.288Z"
+    },
+    {
+      "id": "ev_bd3d2ffeaaa0",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-11-30T20:06:35.288Z"
+    },
+    {
+      "id": "ev_c8d072b5a8eb",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-11-30T22:50:20.183Z"
+    },
+    {
+      "id": "ev_77a46600459c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-30T22:44:01.403Z"
+    },
+    {
+      "id": "ev_80b66615ae91",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-11-30T22:44:01.403Z"
+    },
+    {
+      "id": "ev_f16f68275d2e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "direct",
+      "ts": "2026-12-01T05:28:47.379Z"
+    },
+    {
+      "id": "ev_2b8bae4db76e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T23:15:11.057Z"
+    },
+    {
+      "id": "ev_1c8891fbfc0f",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "tablet",
+      "referrer": "tiktok.com",
+      "ts": "2026-11-30T23:15:11.057Z"
+    },
+    {
+      "id": "ev_303d539ebd8f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-01T02:38:08.456Z"
+    },
+    {
+      "id": "ev_79d9888599c6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-01T01:40:13.576Z"
+    },
+    {
+      "id": "ev_ba277d0dbca8",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-01T01:40:13.576Z"
+    },
+    {
+      "id": "ev_dfe23c605d8d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-01T21:57:17.743Z"
+    },
+    {
+      "id": "ev_0bf658a290a0",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-01T21:57:17.743Z"
+    },
+    {
+      "id": "ev_1af9fe661b63",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-12-01T21:40:32.568Z"
+    },
+    {
+      "id": "ev_447b55e6c7aa",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-12-02T03:00:54.681Z"
+    },
+    {
+      "id": "ev_7388c4cae4bf",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-12-02T03:00:54.681Z"
+    },
+    {
+      "id": "ev_ca64c37bd60c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-02T02:58:16.995Z"
+    },
+    {
+      "id": "ev_562b3c23dec1",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-02T05:40:00.412Z"
+    },
+    {
+      "id": "ev_cb2c3985e670",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-02T05:40:00.412Z"
+    },
+    {
+      "id": "ev_1d6a04b13e10",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-01T18:04:53.728Z"
+    },
+    {
+      "id": "ev_99ccebf869b8",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-12-02T05:51:50.854Z"
+    },
+    {
+      "id": "ev_13ed7dfa1b2e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-12-02T05:51:50.854Z"
+    },
+    {
+      "id": "ev_92c7a7e7424e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-12-01T18:09:20.592Z"
+    },
+    {
+      "id": "ev_c64771f715fc",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-02T05:09:29.191Z"
+    },
+    {
+      "id": "ev_0ac7fde4656f",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-02T05:09:29.191Z"
+    },
+    {
+      "id": "ev_8a6b87441735",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-01T19:13:12.753Z"
+    },
+    {
+      "id": "ev_eba77d5d1784",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-02T04:19:19.016Z"
+    },
+    {
+      "id": "ev_abb89325903b",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-02T04:19:19.016Z"
+    },
+    {
+      "id": "ev_3fb1a3929d39",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-12-01T19:09:19.048Z"
+    },
+    {
+      "id": "ev_37e0387b6e47",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-12-01T19:49:21.280Z"
+    },
+    {
+      "id": "ev_ee4b2f40fb18",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-12-01T19:49:21.280Z"
+    },
+    {
+      "id": "ev_7dad5b16d9b3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-01T19:06:51.172Z"
+    },
+    {
+      "id": "ev_4a2df1df6a5b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-02T03:59:55.434Z"
+    },
+    {
+      "id": "ev_70c732204bd4",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-02T03:59:55.434Z"
+    },
+    {
+      "id": "ev_eb037d8e586c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-02T05:30:15.314Z"
+    },
+    {
+      "id": "ev_7e681804c916",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-12-02T01:18:17.757Z"
+    },
+    {
+      "id": "ev_c158e594567b",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-12-02T01:18:17.757Z"
+    },
+    {
+      "id": "ev_f458f5beec03",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-12-02T02:28:59.908Z"
+    },
+    {
+      "id": "ev_117bcdfb49cb",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-02T00:29:11.944Z"
+    },
+    {
+      "id": "ev_a6603f8a067c",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-02T00:29:11.944Z"
+    },
+    {
+      "id": "ev_c85a39d49270",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-01T20:50:14.469Z"
+    },
+    {
+      "id": "ev_41a5a85a9276",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-02T01:29:59.919Z"
+    },
+    {
+      "id": "ev_0a40043baabc",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-02T01:29:59.919Z"
+    },
+    {
+      "id": "ev_1c6d2f0c5ece",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-12-01T18:43:35.279Z"
+    },
+    {
+      "id": "ev_de450043f977",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-12-02T04:21:04.579Z"
+    },
+    {
+      "id": "ev_aae58660ecbe",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-12-02T04:21:04.579Z"
+    },
+    {
+      "id": "ev_9691ce8db88b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-01T20:16:39.697Z"
+    },
+    {
+      "id": "ev_3551234a451d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-01T19:58:56.866Z"
+    },
+    {
+      "id": "ev_e3c3682797d4",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-01T19:58:56.866Z"
+    },
+    {
+      "id": "ev_9ad67114138c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-02T05:16:43.770Z"
+    },
+    {
+      "id": "ev_5c6902b6d01b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-12-01T18:37:12.286Z"
+    },
+    {
+      "id": "ev_b6172f9b83c4",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-12-01T18:37:12.286Z"
+    },
+    {
+      "id": "ev_1e412c1284f6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-12-01T18:25:22.721Z"
+    },
+    {
+      "id": "ev_81762ebabb86",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-01T23:07:15.323Z"
+    },
+    {
+      "id": "ev_d38179a1498e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-01T23:07:15.323Z"
+    },
+    {
+      "id": "ev_4f5af577d02e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-02T02:53:47.996Z"
+    },
+    {
+      "id": "ev_148d8e566be5",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-01T19:18:16.094Z"
+    },
+    {
+      "id": "ev_be242e353c01",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-01T19:18:16.094Z"
+    },
+    {
+      "id": "ev_7a3f420500c2",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-12-01T23:34:14.878Z"
+    },
+    {
+      "id": "ev_164eb21fd6e3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-12-02T01:40:50.007Z"
+    },
+    {
+      "id": "ev_9ff7f0c1945e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-12-02T01:40:50.007Z"
+    },
+    {
+      "id": "ev_49ed2656faf3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-01T20:16:38.617Z"
+    },
+    {
+      "id": "ev_9a3f6170a2da",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-01T18:28:05.035Z"
+    },
+    {
+      "id": "ev_048f33b5817e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-01T18:28:05.035Z"
+    },
+    {
+      "id": "ev_c70c393c6c5c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-02T05:26:25.928Z"
+    },
+    {
+      "id": "ev_7392eb1e1481",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-12-02T05:48:49.069Z"
+    },
+    {
+      "id": "ev_8ea8f0468c01",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "desktop",
+      "referrer": "instagram.com",
+      "ts": "2026-12-02T05:48:49.069Z"
+    },
+    {
+      "id": "ev_b86d46501ca4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "direct",
+      "ts": "2026-12-01T23:50:24.869Z"
+    },
+    {
+      "id": "ev_2624043a1b4f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-01T18:23:39.691Z"
+    },
+    {
+      "id": "ev_7f5a34a86ebf",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-01T18:23:39.691Z"
+    },
+    {
+      "id": "ev_9b70c80bd6c9",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-02T03:07:36.935Z"
+    },
+    {
+      "id": "ev_ecfd4afe1b02",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-02T04:49:44.542Z"
+    },
+    {
+      "id": "ev_5aeea8cb8d7e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "google.com",
+      "ts": "2026-12-02T04:49:44.542Z"
+    },
+    {
+      "id": "ev_d60d54985982",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T05:01:11.200Z"
+    },
+    {
+      "id": "ev_1b0397f58bdf",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T05:01:11.200Z"
+    },
+    {
+      "id": "ev_dd6e8e694434",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T00:43:45.594Z"
+    },
+    {
+      "id": "ev_24c7f51018a6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-02T21:47:44.112Z"
+    },
+    {
+      "id": "ev_dfff233f92e9",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-02T21:47:44.112Z"
+    },
+    {
+      "id": "ev_580cb0d1d4c1",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-12-02T20:58:06.089Z"
+    },
+    {
+      "id": "ev_90a2e8a09a0d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-02T23:47:46.094Z"
+    },
+    {
+      "id": "ev_5a104c3e9f49",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-02T23:47:46.094Z"
+    },
+    {
+      "id": "ev_8eb201989ab1",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T01:14:29.613Z"
+    },
+    {
+      "id": "ev_727f43b5e815",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T05:33:48.656Z"
+    },
+    {
+      "id": "ev_266c477749fc",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T05:33:48.656Z"
+    },
+    {
+      "id": "ev_8d260342a3e3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-03T00:19:13.838Z"
+    },
+    {
+      "id": "ev_f41453aa0ba4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T00:40:19.711Z"
+    },
+    {
+      "id": "ev_8f5d62b72af9",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T00:40:19.711Z"
+    },
+    {
+      "id": "ev_482dc3f29919",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-03T00:47:13.704Z"
+    },
+    {
+      "id": "ev_a83cac143a2c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-02T21:49:22.938Z"
+    },
+    {
+      "id": "ev_46bdfaa5cbcc",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-02T21:49:22.938Z"
+    },
+    {
+      "id": "ev_0e5a978e9e13",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-02T23:10:43.403Z"
+    },
+    {
+      "id": "ev_079102b7c17a",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-02T20:04:06.837Z"
+    },
+    {
+      "id": "ev_93d1d88d2ed0",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-02T20:04:06.837Z"
+    },
+    {
+      "id": "ev_18872cef8b70",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T00:31:56.158Z"
+    },
+    {
+      "id": "ev_f225ae5293a3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-02T19:07:40.969Z"
+    },
+    {
+      "id": "ev_5e80f22c56bd",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-02T19:07:40.969Z"
+    },
+    {
+      "id": "ev_46ead122c804",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-02T23:56:43.669Z"
+    },
+    {
+      "id": "ev_d416aa8b8bdc",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T05:52:28.655Z"
+    },
+    {
+      "id": "ev_3506dbf6cc11",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T05:52:28.655Z"
+    },
+    {
+      "id": "ev_8b937454d384",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-03T00:04:17.235Z"
+    },
+    {
+      "id": "ev_4821be36417c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-12-02T22:44:39.203Z"
+    },
+    {
+      "id": "ev_4e9688e87ac9",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-12-02T22:44:39.203Z"
+    },
+    {
+      "id": "ev_e60234798971",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-03T01:42:51.330Z"
+    },
+    {
+      "id": "ev_eefc2af235f6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T05:12:37.243Z"
+    },
+    {
+      "id": "ev_0ae6f4d21a83",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T05:12:37.243Z"
+    },
+    {
+      "id": "ev_4b81cfdaf7b3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-02T23:22:09.529Z"
+    },
+    {
+      "id": "ev_520cf04df480",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-03T01:01:16.427Z"
+    },
+    {
+      "id": "ev_5a48f8191161",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-03T01:01:16.427Z"
+    },
+    {
+      "id": "ev_87d96287c760",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T03:59:43.164Z"
+    },
+    {
+      "id": "ev_f8a455f5a4e3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-02T23:41:38.333Z"
+    },
+    {
+      "id": "ev_c9bb9720e2ca",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-02T23:41:38.333Z"
+    },
+    {
+      "id": "ev_8273cd0fffe4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T04:04:46.336Z"
+    },
+    {
+      "id": "ev_262d7f8277ee",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-02T23:42:40.180Z"
+    },
+    {
+      "id": "ev_514f8a9ffd4a",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-02T23:42:40.180Z"
+    },
+    {
+      "id": "ev_dde0c620d688",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-02T21:40:38.311Z"
+    },
+    {
+      "id": "ev_431f8a950bb6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T03:46:29.963Z"
+    },
+    {
+      "id": "ev_cd1644cd0c3e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T03:46:29.963Z"
+    },
+    {
+      "id": "ev_03f48016f2e0",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-03T00:56:00.947Z"
+    },
+    {
+      "id": "ev_a34f3a698618",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T02:31:00.698Z"
+    },
+    {
+      "id": "ev_9be568ef3418",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T02:31:00.698Z"
+    },
+    {
+      "id": "ev_e2299884c27d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-02T22:51:24.831Z"
+    },
+    {
+      "id": "ev_99f9f0dacf81",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-02T21:29:05.285Z"
+    },
+    {
+      "id": "ev_6fbec2776749",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-02T21:29:05.285Z"
+    },
+    {
+      "id": "ev_bdd47a1fd3ba",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-12-02T20:23:21.019Z"
+    },
+    {
+      "id": "ev_a8cc400a4b0e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-02T22:48:11.155Z"
+    },
+    {
+      "id": "ev_970eff08f235",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-02T22:48:11.155Z"
+    },
+    {
+      "id": "ev_8df47edbea14",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T03:17:59.390Z"
+    },
+    {
+      "id": "ev_ba56f1d6acc7",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T01:13:34.153Z"
+    },
+    {
+      "id": "ev_f0c571f8bb19",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T01:13:34.153Z"
+    },
+    {
+      "id": "ev_1d1c596a4f0e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-03T00:50:34.765Z"
+    },
+    {
+      "id": "ev_18161c0e1f6e",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-12-02T22:08:32.995Z"
+    },
+    {
+      "id": "ev_cdd92e5fde79",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "tablet",
+      "referrer": "instagram.com",
+      "ts": "2026-12-02T22:08:32.995Z"
+    },
+    {
+      "id": "ev_292184f26f1b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-02T21:02:54.429Z"
+    },
+    {
+      "id": "ev_4605a69dee9f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-02T23:26:08.962Z"
+    },
+    {
+      "id": "ev_594a01251662",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_2",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-02T23:26:08.962Z"
+    },
+    {
+      "id": "ev_1a4aa33c55f4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T04:45:15.508Z"
+    },
+    {
+      "id": "ev_f2e5d9e056db",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-03T02:51:23.854Z"
+    },
+    {
+      "id": "ev_12a8f77a8acc",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_4",
+      "device": "desktop",
+      "referrer": "google.com",
+      "ts": "2026-12-03T02:51:23.854Z"
+    },
+    {
+      "id": "ev_d0a275dd9ca3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T21:48:18.280Z"
+    },
+    {
+      "id": "ev_7700c30d2f9d",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T21:48:18.280Z"
+    },
+    {
+      "id": "ev_e7624d923439",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-03T23:59:58.159Z"
+    },
+    {
+      "id": "ev_ddeff99a178f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-04T05:45:56.247Z"
+    },
+    {
+      "id": "ev_6833ff59a699",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-04T05:45:56.247Z"
+    },
+    {
+      "id": "ev_451215274365",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T21:22:56.704Z"
+    },
+    {
+      "id": "ev_5ea4a75da3c4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-03T21:45:03.147Z"
+    },
+    {
+      "id": "ev_fb2383e0c4c6",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-03T21:45:03.147Z"
+    },
+    {
+      "id": "ev_1c8c20ce7541",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-04T05:09:13.180Z"
+    },
+    {
+      "id": "ev_cc3f5f7175f6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-04T04:38:56.524Z"
+    },
+    {
+      "id": "ev_59c2d6923078",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-04T04:38:56.524Z"
+    },
+    {
+      "id": "ev_0446dc721ea1",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T21:34:24.491Z"
+    },
+    {
+      "id": "ev_7aa5f22cf40f",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-04T05:55:33.267Z"
+    },
+    {
+      "id": "ev_b7f707544f41",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-04T05:55:33.267Z"
+    },
+    {
+      "id": "ev_777e879d68b8",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-03T18:01:04.769Z"
+    },
+    {
+      "id": "ev_58edadc1a0f6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T21:11:54.020Z"
+    },
+    {
+      "id": "ev_68a798c62b2c",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T21:11:54.020Z"
+    },
+    {
+      "id": "ev_d72e96c842ea",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-03T20:05:19.044Z"
+    },
+    {
+      "id": "ev_74461aa7960b",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T20:14:06.182Z"
+    },
+    {
+      "id": "ev_4b6cdbe14e39",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T20:14:06.182Z"
+    },
+    {
+      "id": "ev_84ec642fc429",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T22:31:26.118Z"
+    },
+    {
+      "id": "ev_bb75aed7b76c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-03T23:09:02.441Z"
+    },
+    {
+      "id": "ev_c5a775b80144",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-03T23:09:02.441Z"
+    },
+    {
+      "id": "ev_1148ad3fedaa",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-04T00:01:07.065Z"
+    },
+    {
+      "id": "ev_b01bfad69e67",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-04T03:15:54.746Z"
+    },
+    {
+      "id": "ev_04759bfe8047",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-04T03:15:54.746Z"
+    },
+    {
+      "id": "ev_461a705fbc98",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T23:21:59.256Z"
+    },
+    {
+      "id": "ev_73666ca9231c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T21:24:33.906Z"
+    },
+    {
+      "id": "ev_533989c3f88e",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T21:24:33.906Z"
+    },
+    {
+      "id": "ev_ccb0890421b7",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-03T18:46:58.819Z"
+    },
+    {
+      "id": "ev_93eba1548b06",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-04T02:34:28.736Z"
+    },
+    {
+      "id": "ev_1d16ba759773",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-04T02:34:28.736Z"
+    },
+    {
+      "id": "ev_71b3ce524cb8",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-04T04:46:07.359Z"
+    },
+    {
+      "id": "ev_ac67704d1a82",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-04T05:21:11.061Z"
+    },
+    {
+      "id": "ev_df1810a691d3",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-04T05:21:11.061Z"
+    },
+    {
+      "id": "ev_d72f2803f7e9",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-04T03:12:26.202Z"
+    },
+    {
+      "id": "ev_0bd91915c6a9",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-04T01:42:53.072Z"
+    },
+    {
+      "id": "ev_01d41ec60775",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-04T01:42:53.072Z"
+    },
+    {
+      "id": "ev_c8328d06d8e6",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T23:59:08.965Z"
+    },
+    {
+      "id": "ev_9004b55b8bac",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-03T23:31:52.106Z"
+    },
+    {
+      "id": "ev_2d1fef27ced0",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-03T23:31:52.106Z"
+    },
+    {
+      "id": "ev_23e805f0868d",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T22:59:26.415Z"
+    },
+    {
+      "id": "ev_d76f2146c5eb",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-04T03:08:32.250Z"
+    },
+    {
+      "id": "ev_6e88ff130956",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-04T03:08:32.250Z"
+    },
+    {
+      "id": "ev_26955405c4c2",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-04T02:44:45.781Z"
+    },
+    {
+      "id": "ev_8290c556db11",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T23:20:02.091Z"
+    },
+    {
+      "id": "ev_e7c280ff03a2",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T23:20:02.091Z"
+    },
+    {
+      "id": "ev_89efe8eba3ba",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-04T00:34:35.496Z"
+    },
+    {
+      "id": "ev_65a8b547a37c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-04T01:59:55.984Z"
+    },
+    {
+      "id": "ev_25e1e2baaf0b",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-04T01:59:55.984Z"
+    },
+    {
+      "id": "ev_15667bf5c17c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-04T00:59:35.045Z"
+    },
+    {
+      "id": "ev_23629a41e2f4",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-04T03:17:53.140Z"
+    },
+    {
+      "id": "ev_9dd2b0c79fd4",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-04T03:17:53.140Z"
+    },
+    {
+      "id": "ev_c434968809c3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-04T02:58:14.128Z"
+    },
+    {
+      "id": "ev_13a480c54dc3",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-04T00:55:00.414Z"
+    },
+    {
+      "id": "ev_aa6606ff1b58",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-04T00:55:00.414Z"
+    },
+    {
+      "id": "ev_4f7fcc1e3cbe",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-03T23:54:18.130Z"
+    },
+    {
+      "id": "ev_3c8a45c82bab",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T21:46:07.061Z"
+    },
+    {
+      "id": "ev_0e63e958cfce",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T21:46:07.061Z"
+    },
+    {
+      "id": "ev_66a1bbce1391",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-03T22:18:49.432Z"
+    },
+    {
+      "id": "ev_e73e5e1a46b8",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T22:23:01.063Z"
+    },
+    {
+      "id": "ev_b112aa910d0b",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "mobile",
+      "referrer": "instagram.com",
+      "ts": "2026-12-03T22:23:01.063Z"
+    },
+    {
+      "id": "ev_77ef56ab857c",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "direct",
+      "ts": "2026-12-03T22:51:04.196Z"
+    },
+    {
+      "id": "ev_e11bc210f354",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-04T03:48:50.142Z"
+    },
+    {
+      "id": "ev_562aa59c6297",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_3",
+      "device": "mobile",
+      "referrer": "tiktok.com",
+      "ts": "2026-12-04T03:48:50.142Z"
+    },
+    {
+      "id": "ev_2917c40edf86",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "desktop",
+      "referrer": "whatsapp.com",
+      "ts": "2026-12-03T19:42:44.895Z"
+    },
+    {
+      "id": "ev_f6bbb1dc6107",
+      "siteId": "site_aura_studio",
+      "type": "view",
+      "blockId": null,
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-03T23:27:04.221Z"
+    },
+    {
+      "id": "ev_5d81439b7dc5",
+      "siteId": "site_aura_studio",
+      "type": "click",
+      "blockId": "blk_as_1",
+      "device": "tablet",
+      "referrer": "google.com",
+      "ts": "2026-12-03T23:27:04.221Z"
+    }
+  ],
+  "leads": [],
+  "tokens": []
+}

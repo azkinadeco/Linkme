@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PUBLIC_DIR = path.join(__dirname, 'public');
 const SHARED_DIR = path.resolve(__dirname, '../shared');
+const UPLOADS_DIR = path.resolve(__dirname, '../data/uploads');
 
 const PORT = Number(process.env.ADMIN_PORT || 7200);
 const API_URL = process.env.API_URL || 'http://localhost:7300';
@@ -64,6 +65,11 @@ export function startAdminServer(port = PORT) {
   const server = http.createServer((req, res) => {
     const urlObj = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
     const pathname = urlObj.pathname;
+
+    if (pathname.startsWith('/uploads/')) {
+      const safeName = path.basename(pathname.slice('/uploads/'.length));
+      return serveStatic(path.join(UPLOADS_DIR, safeName), res);
+    }
 
     if (pathname.startsWith('/shared/')) {
       const rel = path.normalize(pathname.slice('/shared/'.length)).replace(/^(\.\.(\/|\\|$))+/, '');

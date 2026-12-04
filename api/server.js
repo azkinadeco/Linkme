@@ -6,7 +6,8 @@ import { fileURLToPath } from 'node:url';
 import { loadDB, saveDB, hashPassword, verifyPassword, createId, slugify } from './db.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const UPLOADS_DIR = process.env.VERCEL ? '/tmp/linkme-data/uploads' : path.resolve(__dirname, '../data/uploads');
+const BUNDLED_UPLOADS_DIR = path.resolve(__dirname, '../data/uploads');
+const UPLOADS_DIR = process.env.VERCEL ? '/tmp/linkme-data/uploads' : BUNDLED_UPLOADS_DIR;
 const PORT = Number(process.env.API_PORT || 7300);
 
 const IMG_MIME = {
@@ -244,10 +245,13 @@ export async function handleApiRequest(req, res, port = PORT) {
   const db = loadDB();
 
   try {
-      // Serve uploaded images
+      // Serve uploaded images (checks runtime dir first, then bundled data/uploads)
       if (method === 'GET' && pathname.startsWith('/uploads/')) {
         const safeName = path.basename(pathname.slice('/uploads/'.length));
-        const filePath = path.join(UPLOADS_DIR, safeName);
+        let filePath = path.join(UPLOADS_DIR, safeName);
+        if (!fs.existsSync(filePath) && fs.existsSync(path.join(BUNDLED_UPLOADS_DIR, safeName))) {
+          filePath = path.join(BUNDLED_UPLOADS_DIR, safeName);
+        }
         if (!fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
           res.writeHead(404, { 'Content-Type': 'text/plain' });
           return res.end('Not Found');

@@ -195,6 +195,30 @@ async function renderDirectory() {
                     </div>
                   </div>
                 </div>
+
+                <div class="float-card float-card-1">
+                  <div class="float-icon emerald">${SAAS_ICONS.chart}</div>
+                  <div>
+                    <div class="float-label">Click-Through Rate</div>
+                    <div class="float-val">+248% Live</div>
+                  </div>
+                </div>
+
+                <div class="float-card float-card-2">
+                  <div class="float-icon cyan">${SAAS_ICONS.sparkles}</div>
+                  <div>
+                    <div class="float-label">Fast Redirect</div>
+                    <div class="float-val">&lt;50ms Ready</div>
+                  </div>
+                </div>
+
+                <div class="float-card float-card-3">
+                  <div class="float-icon indigo">${SAAS_ICONS.layers}</div>
+                  <div>
+                    <div class="float-label">Multi-Business</div>
+                    <div class="float-val">${allSites.length} Site Aktif</div>
+                  </div>
+                </div>
               </div>
             </div>
           </section>
@@ -225,13 +249,15 @@ async function renderDirectory() {
     const stage3d = document.getElementById('hero-3d-stage');
     if (stageWrap && stage3d && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       stageWrap.addEventListener('pointermove', (e) => {
+        stage3d.classList.add('is-tilting');
         const rect = stageWrap.getBoundingClientRect();
         const x = (e.clientX - rect.left) / rect.width - 0.5;
         const y = (e.clientY - rect.top) / rect.height - 0.5;
-        stage3d.style.transform = `rotateY(${(-8 + x * 16).toFixed(2)}deg) rotateX(${(4 - y * 12).toFixed(2)}deg)`;
+        stage3d.style.transform = `rotateY(${(-10 + x * 18).toFixed(2)}deg) rotateX(${(6 - y * 14).toFixed(2)}deg)`;
       });
       stageWrap.addEventListener('pointerleave', () => {
-        stage3d.style.transform = 'rotateY(-10deg) rotateX(5deg)';
+        stage3d.classList.remove('is-tilting');
+        stage3d.style.transform = '';
       });
     }
 
