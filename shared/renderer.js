@@ -64,6 +64,22 @@ export function getThemeVars(siteTheme) {
   return { theme: t, styleAttr: vars.join('; ') };
 }
 
+function buildBlockStyle(block) {
+  const parts = [];
+  if (block.btnBg) parts.push(`background:${escapeHtml(block.btnBg)}`);
+  if (block.btnText) parts.push(`color:${escapeHtml(block.btnText)}`);
+  if (block.btnBorder) parts.push(`border-color:${escapeHtml(block.btnBorder)}`);
+  return parts.join(';');
+}
+
+function buildThumbStyle(block) {
+  const parts = [];
+  if (block.iconBg) parts.push(`background:${escapeHtml(block.iconBg)}`);
+  if (block.iconColor) parts.push(`color:${escapeHtml(block.iconColor)}`);
+  else if (block.btnText) parts.push(`color:${escapeHtml(block.btnText)}`);
+  return parts.length ? ` style="${parts.join(';')}"` : '';
+}
+
 export function renderLinkMePage(site, options = {}) {
   const { isPreview = false, showBranding = true, apiBase = '' } = options;
   const { theme, styleAttr } = getThemeVars(site.theme);
@@ -134,9 +150,12 @@ export function renderLinkMePage(site, options = {}) {
         const waUrl = buildWhatsAppUrl(block.phone || block.url, block.message || '');
         const href = isPreview ? '#preview' : escapeHtml(waUrl);
         const target = isPreview ? '' : 'target="_blank" rel="noopener noreferrer"';
+        const customStyle = buildBlockStyle(block);
+        const styleStr = `style="--i:${index}${customStyle ? ';' + customStyle : ''}"`;
+        const thumbStyle = buildThumbStyle(block);
         return `
-          <a class="lm-btn lm-wa-btn lm-stagger ${block.highlight ? 'lm-btn-highlight' : ''}" ${stagger} href="${href}" ${target} data-block-id="${escapeHtml(block.id)}" data-track-click="1">
-            <div class="lm-btn-thumb">${SOCIAL_ICONS.whatsapp}</div>
+          <a class="lm-btn lm-wa-btn lm-stagger ${block.highlight ? 'lm-btn-highlight' : ''}" ${styleStr} href="${href}" ${target} data-block-id="${escapeHtml(block.id)}" data-track-click="1">
+            <div class="lm-btn-thumb"${thumbStyle}>${SOCIAL_ICONS.whatsapp}</div>
             <div class="lm-btn-title-wrap">
               <span class="lm-btn-title">${escapeHtml(block.title || 'Chat WhatsApp')}</span>
               ${block.badge ? `<span class="lm-badge">${escapeHtml(block.badge)}</span>` : ''}
@@ -170,15 +189,18 @@ export function renderLinkMePage(site, options = {}) {
           </div>`;
       }
 
-      // Default: Ultra-clean, Title-Only Link Button
+      // Default: Ultra-clean, Title-Only Link Button (with per-button color support)
       const href = isPreview ? '#preview' : escapeHtml(block.url || '#');
       const target = isPreview ? '' : 'target="_blank" rel="noopener noreferrer"';
       const hasThumb = Boolean(block.thumbnailUrl || block.icon);
+      const customStyle = buildBlockStyle(block);
+      const styleStr = `style="--i:${index}${customStyle ? ';' + customStyle : ''}"`;
+      const thumbStyle = buildThumbStyle(block);
       return `
-        <a class="lm-btn ${btnStyleClass} lm-stagger ${block.highlight ? 'lm-btn-highlight' : ''}" ${stagger} href="${href}" ${target} data-block-id="${escapeHtml(block.id)}" data-track-click="1">
+        <a class="lm-btn ${btnStyleClass} lm-stagger ${block.highlight ? 'lm-btn-highlight' : ''}" ${styleStr} href="${href}" ${target} data-block-id="${escapeHtml(block.id)}" data-track-click="1">
           ${
             hasThumb
-              ? `<div class="lm-btn-thumb">${block.thumbnailUrl ? `<img src="${escapeHtml(block.thumbnailUrl)}" alt=""/>` : escapeHtml(block.icon)}</div>`
+              ? `<div class="lm-btn-thumb"${thumbStyle}>${block.thumbnailUrl ? `<img src="${escapeHtml(block.thumbnailUrl)}" alt=""/>` : escapeHtml(block.icon)}</div>`
               : `<span class="lm-btn-thumb-empty"></span>`
           }
           <div class="lm-btn-title-wrap">

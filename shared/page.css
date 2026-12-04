@@ -650,16 +650,16 @@
   height: 16px;
 }
 
-/* WhatsApp Special Button — Clean & Title-Only */
+/* WhatsApp Special Button — Clean & Customizable */
 .lm-wa-btn {
-  background: linear-gradient(135deg, #22c55e 0%, #15803d 100%) !important;
-  border-color: rgba(255, 255, 255, 0.18) !important;
-  color: #ffffff !important;
+  background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
 }
 
 .lm-wa-btn .lm-btn-thumb {
   background: rgba(255, 255, 255, 0.2);
-  color: #ffffff;
+  color: inherit;
 }
 
 .lm-wa-btn .lm-btn-thumb svg {

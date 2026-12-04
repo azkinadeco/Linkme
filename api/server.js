@@ -3,7 +3,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadDB, saveDB, hashPassword, verifyPassword, createId, slugify } from './db.js';
+import { loadDB, loadDBAsync, saveDBAsync, getStorageStatus, hashPassword, verifyPassword, createId, slugify } from './db.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const BUNDLED_UPLOADS_DIR = path.resolve(__dirname, '../data/uploads');
@@ -228,7 +228,6 @@ function computeSiteAnalytics(db, site, days = 14) {
 }
 
 export async function handleApiRequest(req, res, port = PORT) {
-  loadDB();
   if (req.method === 'OPTIONS') {
     res.writeHead(204, {
       'Access-Control-Allow-Origin': '*',
@@ -242,7 +241,7 @@ export async function handleApiRequest(req, res, port = PORT) {
   const urlObj = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
   const pathname = urlObj.pathname;
   const method = req.method;
-  const db = loadDB();
+  const db = await loadDBAsync(method !== 'GET');
 
   try {
       // Serve uploaded images (checks runtime dir first, then bundled data/uploads)
@@ -267,7 +266,7 @@ export async function handleApiRequest(req, res, port = PORT) {
 
       // Health check
       if (method === 'GET' && pathname === '/api/health') {
-        return sendJson(res, 200, { ok: true, service: 'link-me-api', sites: db.sites.length });
+        return sendJson(res, 200, { ok: true, service: 'link-me-api', sites: db.sites.length, storage: getStorageStatus() });
       }
 
       // ================= AUTH =================
@@ -309,7 +308,7 @@ export async function handleApiRequest(req, res, port = PORT) {
         }
         db.admin.passwordHash = hashPassword(nextPass);
         if (body.displayName) db.admin.displayName = String(body.displayName).trim();
-        saveDB(db);
+        await saveDBAsync(db);
         return sendJson(res, 200, { ok: true });
       }
 
@@ -368,7 +367,7 @@ export async function handleApiRequest(req, res, port = PORT) {
         if (db.events.length > 25000) {
           db.events = db.events.slice(-25000);
         }
-        saveDB(db);
+        await saveDBAsync(db);
         return sendJson(res, 200, { ok: true });
       }
 
@@ -393,7 +392,7 @@ export async function handleApiRequest(req, res, port = PORT) {
           createdAt: new Date().toISOString()
         };
         db.leads.unshift(lead);
-        saveDB(db);
+        await saveDBAsync(db);
         return sendJson(res, 201, { ok: true, lead });
       }
 
@@ -433,7 +432,7 @@ export async function handleApiRequest(req, res, port = PORT) {
         const ctx = requireClientToken(req, res, db);
         if (!ctx) return;
         ctx.rec.lastUsedAt = new Date().toISOString();
-        saveDB(db);
+        await saveDBAsync(db);
         return sendJson(res, 200, {
           valid: true,
           tokenInfo: { id: ctx.rec.id, label: ctx.rec.label, siteId: ctx.rec.siteId },
@@ -474,7 +473,7 @@ export async function handleApiRequest(req, res, port = PORT) {
         };
         db.sites[idx] = updated;
         ctx.rec.lastUsedAt = new Date().toISOString();
-        saveDB(db);
+        await saveDBAsync(db);
         return sendJson(res, 200, { site: updated });
       }
 
@@ -517,6 +516,7 @@ export async function handleApiRequest(req, res, port = PORT) {
           });
           const overallCtr = totalViews > 0 ? Number(((totalClicks / totalViews) * 100).toFixed(1)) : 0;
           return sendJson(res, 200, {
+            storage: getStorageStatus(),
             totals: {
               sites: db.sites.length,
               publishedSites: db.sites.filter((s) => s.published !== false).length,
@@ -583,7 +583,7 @@ export async function handleApiRequest(req, res, port = PORT) {
             updatedAt: now
           };
           db.sites.unshift(newSite);
-          saveDB(db);
+          await saveDBAsync(db);
           return sendJson(res, 201, { site: newSite });
         }
 
@@ -628,7 +628,7 @@ export async function handleApiRequest(req, res, port = PORT) {
               updatedAt: new Date().toISOString()
             };
             db.sites[idx] = updated;
-            saveDB(db);
+            await saveDBAsync(db);
             return sendJson(res, 200, { site: updated });
           }
 
@@ -638,7 +638,7 @@ export async function handleApiRequest(req, res, port = PORT) {
             db.leads = db.leads.filter((l) => l.siteId !== id);
             const removedTokens = (db.tokens || []).filter((t) => t.siteId === id);
             db.tokens = (db.tokens || []).filter((t) => t.siteId !== id);
-            saveDB(db);
+            await saveDBAsync(db);
             for (const t of removedTokens) revokeTokenStreams(t.token);
             return sendJson(res, 200, { ok: true });
           }
@@ -661,7 +661,7 @@ export async function handleApiRequest(req, res, port = PORT) {
             updatedAt: now
           };
           db.sites.unshift(clone);
-          saveDB(db);
+          await saveDBAsync(db);
           return sendJson(res, 201, { site: clone });
         }
 
@@ -676,7 +676,7 @@ export async function handleApiRequest(req, res, port = PORT) {
           }
           if (method === 'DELETE') {
             db.events = db.events.filter((e) => e.siteId !== id);
-            saveDB(db);
+            await saveDBAsync(db);
             return sendJson(res, 200, { ok: true });
           }
         }
@@ -692,7 +692,7 @@ export async function handleApiRequest(req, res, port = PORT) {
         if (method === 'DELETE' && leadDelMatch) {
           const leadId = decodeURIComponent(leadDelMatch[1]);
           db.leads = db.leads.filter((l) => l.id !== leadId);
-          saveDB(db);
+          await saveDBAsync(db);
           return sendJson(res, 200, { ok: true });
         }
 
@@ -726,7 +726,7 @@ export async function handleApiRequest(req, res, port = PORT) {
           };
           db.tokens = db.tokens || [];
           db.tokens.unshift(tokenRec);
-          saveDB(db);
+          await saveDBAsync(db);
           return sendJson(res, 201, {
             token: { ...tokenRec, siteName: site.name, siteSlug: site.slug }
           });
@@ -738,7 +738,7 @@ export async function handleApiRequest(req, res, port = PORT) {
           const found = (db.tokens || []).find((t) => t.id === tokId);
           if (!found) return sendJson(res, 404, { error: 'Token tidak ditemukan.' });
           db.tokens = db.tokens.filter((t) => t.id !== tokId);
-          saveDB(db);
+          await saveDBAsync(db);
           // Immediately kick out & auto-refresh any active client editor using this token!
           revokeTokenStreams(found.token);
           return sendJson(res, 200, { ok: true, revoked: true });
@@ -786,7 +786,7 @@ export async function handleApiRequest(req, res, port = PORT) {
             db.sites.unshift(site);
             imported.push(site);
           }
-          saveDB(db);
+          await saveDBAsync(db);
           return sendJson(res, 201, { ok: true, importedCount: imported.length, sites: imported });
         }
       }

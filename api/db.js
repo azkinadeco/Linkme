@@ -335,6 +335,28 @@ function createSeedData() {
 }
 
 let cache = null;
+let cacheFetchedAt = 0;
+let githubFileSha = null;
+
+function getRedisConfig() {
+  const url = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL || '';
+  const token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN || '';
+  return url && token ? { url: url.replace(/\/+$/, ''), token } : null;
+}
+
+function getGithubConfig() {
+  const token = process.env.GITHUB_TOKEN || '';
+  const repo = process.env.GITHUB_REPO || 'azkinadeco/Linkme';
+  const branch = process.env.GITHUB_BRANCH || 'main';
+  return token ? { token, repo, branch } : null;
+}
+
+export function getStorageStatus() {
+  if (getRedisConfig()) return { mode: 'redis', persistent: true, label: 'Cloud Redis Sync Aktif' };
+  if (getGithubConfig()) return { mode: 'github', persistent: true, label: 'GitHub Auto-Sync Aktif' };
+  if (process.env.VERCEL) return { mode: 'ephemeral', persistent: false, label: 'Mode Sementara (Belum Terhubung Cloud Storage)' };
+  return { mode: 'local', persistent: true, label: 'Local Disk Storage' };
+}
 
 function normalizeUploadUrls(db) {
   if (!db || !Array.isArray(db.sites)) return db;
@@ -347,6 +369,9 @@ function normalizeUploadUrls(db) {
       if (b.imageUrl) b.imageUrl = fix(b.imageUrl);
     }
   }
+  if (!Array.isArray(db.tokens)) db.tokens = [];
+  if (!Array.isArray(db.events)) db.events = [];
+  if (!Array.isArray(db.leads)) db.leads = [];
   return db;
 }
 
@@ -367,10 +392,6 @@ export function loadDB() {
   }
   const raw = fs.readFileSync(DB_PATH, 'utf8');
   cache = normalizeUploadUrls(JSON.parse(raw));
-  if (!Array.isArray(cache.tokens)) {
-    cache.tokens = [];
-    saveDB(cache);
-  }
   return cache;
 }
 
@@ -379,7 +400,113 @@ export function saveDB(db) {
     fs.mkdirSync(DATA_DIR, { recursive: true });
   }
   cache = db;
+  cacheFetchedAt = Date.now();
   const tmpPath = `${DB_PATH}.tmp`;
   fs.writeFileSync(tmpPath, JSON.stringify(db, null, 2), 'utf8');
   fs.renameSync(tmpPath, DB_PATH);
+}
+
+export async function loadDBAsync(forceFresh = false) {
+  const redis = getRedisConfig();
+  if (redis) {
+    if (!forceFresh && cache && Date.now() - cacheFetchedAt < 1500) return cache;
+    try {
+      const r = await fetch(`${redis.url}/get/linkme_db`, {
+        headers: { Authorization: `Bearer ${redis.token}` }
+      });
+      if (r.ok) {
+        const json = await r.json();
+        if (json?.result) {
+          cache = normalizeUploadUrls(typeof json.result === 'string' ? JSON.parse(json.result) : json.result);
+          cacheFetchedAt = Date.now();
+          return cache;
+        }
+      }
+    } catch {
+      // Fall through to local/bundled seed
+    }
+    const seeded = loadDB();
+    await saveDBAsync(seeded);
+    return seeded;
+  }
+
+  const gh = getGithubConfig();
+  if (gh) {
+    if (!forceFresh && cache && Date.now() - cacheFetchedAt < 2000) return cache;
+    try {
+      const r = await fetch(`https://api.github.com/repos/${gh.repo}/contents/data/db.json?ref=${gh.branch}`, {
+        headers: {
+          Authorization: `Bearer ${gh.token}`,
+          Accept: 'application/vnd.github+json',
+          'User-Agent': 'link-me-app'
+        }
+      });
+      if (r.ok) {
+        const file = await r.json();
+        githubFileSha = file.sha;
+        const decoded = Buffer.from(file.content || '', 'base64').toString('utf8');
+        cache = normalizeUploadUrls(JSON.parse(decoded));
+        cacheFetchedAt = Date.now();
+        return cache;
+      }
+    } catch {
+      // Fall through to local/bundled seed
+    }
+  }
+
+  return loadDB();
+}
+
+export async function saveDBAsync(db) {
+  saveDB(db);
+
+  const redis = getRedisConfig();
+  if (redis) {
+    await fetch(`${redis.url}/set/linkme_db`, {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${redis.token}`,
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify(db)
+    });
+    return;
+  }
+
+  const gh = getGithubConfig();
+  if (gh) {
+    const url = `https://api.github.com/repos/${gh.repo}/contents/data/db.json`;
+    if (!githubFileSha) {
+      const metaRes = await fetch(`${url}?ref=${gh.branch}`, {
+        headers: {
+          Authorization: `Bearer ${gh.token}`,
+          Accept: 'application/vnd.github+json',
+          'User-Agent': 'link-me-app'
+        }
+      });
+      if (metaRes.ok) {
+        const meta = await metaRes.json();
+        githubFileSha = meta.sha;
+      }
+    }
+    const putRes = await fetch(url, {
+      method: 'PUT',
+      headers: {
+        Authorization: `Bearer ${gh.token}`,
+        Accept: 'application/vnd.github+json',
+        'Content-Type': 'application/json',
+        'User-Agent': 'link-me-app'
+      },
+      body: JSON.stringify({
+        message: 'Auto-sync Link Me data from Admin Studio',
+        content: Buffer.from(JSON.stringify(db, null, 2), 'utf8').toString('base64'),
+        branch: gh.branch,
+        ...(githubFileSha ? { sha: githubFileSha } : {})
+      })
+    });
+    if (putRes.ok) {
+      const updated = await putRes.json();
+      githubFileSha = updated?.content?.sha || githubFileSha;
+    }
+  }
 }

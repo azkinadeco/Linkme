@@ -54,14 +54,14 @@ function renderAdminHtml() {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/shared/page.css?v=6" />
-  <link rel="stylesheet" href="/assets/admin.css?v=6" />
+  <link rel="stylesheet" href="/shared/page.css?v=7" />
+  <link rel="stylesheet" href="/assets/admin.css?v=7" />
 </head>
 <body>
   <div id="admin-root" data-api-url="${API_URL}" data-public-url="${PUBLIC_URL}"></div>
   <div id="admin-modal"></div>
   <div id="admin-toast"></div>
-  <script type="module" src="/assets/admin.js?v=6"></script>
+  <script type="module" src="/assets/admin.js?v=7"></script>
 </body>
 </html>`;
 }

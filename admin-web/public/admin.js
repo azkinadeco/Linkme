@@ -441,6 +441,7 @@ function renderSidebar() {
 function renderOverviewContent() {
   const totals = state.overview?.totals || { sites: 0, views: 0, clicks: 0, ctr: 0, leads: 0 };
   const sites = state.overview?.sites || [];
+  const storage = state.overview?.storage;
 
   return `
     <div class="topbar">
@@ -454,6 +455,18 @@ function renderOverviewContent() {
     </div>
 
     <div class="page-pad">
+      ${
+        storage && storage.persistent === false
+          ? `<div class="panel-card" style="background:#fffbeb;border-color:#fde68a;color:#92400e;margin-bottom:16px;">
+              <strong>⚠️ Mode Penyimpanan Sementara di Vercel</strong>
+              <p style="margin:6px 0 0;font-size:13px;line-height:1.5;">
+                Agar bisnis baru yang kamu buat di Admin Vercel langsung tersimpan permanen dan bisa dibuka dari HP mana pun, aktifkan salah satu di Dashboard Vercel (1 menit, gratis):<br/>
+                <strong>Cara 1 (Paling Cepat):</strong> Vercel Dashboard → tab <strong>Storage</strong> → <strong>Create Database</strong> → <strong>Upstash Redis</strong> → Connect ke project ini → Redeploy.<br/>
+                <strong>Cara 2 (Auto-Push GitHub):</strong> Vercel Dashboard → <strong>Settings → Environment Variables</strong> → tambahkan <code>GITHUB_TOKEN</code> (Personal Access Token GitHub dengan izin repo) → Redeploy.
+              </p>
+            </div>`
+          : ''
+      }
       <div class="kpi-grid">
         <div class="kpi-card">
           <div class="kpi-label">Total Link Site Bisnis</div>
@@ -621,6 +634,43 @@ function renderLinksTab(site) {
                         : ''
                     }
                   </div>
+                  ${
+                    type === 'link' || type === 'whatsapp'
+                      ? `<div class="panel-card" style="margin:10px 0 6px;padding:12px 14px;background:#ffffff;">
+                          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+                            <strong style="font-size:12.5px;">🎨 Warna Tombol & Logo</strong>
+                            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                              <button type="button" class="btn btn-outline btn-sm" data-btn-preset="${idx}:white">Putih • Hitam</button>
+                              <button type="button" class="btn btn-dark btn-sm" data-btn-preset="${idx}:black">Hitam • Putih</button>
+                              <button type="button" class="btn btn-outline btn-sm" style="border-color:#22c55e;color:#15803d;" data-btn-preset="${idx}:wa">Hijau WA</button>
+                              <button type="button" class="btn btn-outline btn-sm" data-btn-preset="${idx}:reset">Ikuti Tema</button>
+                            </div>
+                          </div>
+                          <div class="form-grid" style="grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;">
+                            <div class="field" style="margin-bottom:0;">
+                              <label>Background</label>
+                              <input class="input" type="color" data-bf="${idx}:btnBg" value="${escapeHtml((b.btnBg && b.btnBg.startsWith('#')) ? b.btnBg : (type === 'whatsapp' ? '#22c55e' : '#ffffff'))}" />
+                            </div>
+                            <div class="field" style="margin-bottom:0;">
+                              <label>Warna Tulisan</label>
+                              <input class="input" type="color" data-bf="${idx}:btnText" value="${escapeHtml((b.btnText && b.btnText.startsWith('#')) ? b.btnText : (type === 'whatsapp' ? '#ffffff' : '#0f172a'))}" />
+                            </div>
+                            <div class="field" style="margin-bottom:0;">
+                              <label>Warna Logo/Ikon</label>
+                              <input class="input" type="color" data-bf="${idx}:iconColor" value="${escapeHtml((b.iconColor && b.iconColor.startsWith('#')) ? b.iconColor : ((b.btnText && b.btnText.startsWith('#')) ? b.btnText : (type === 'whatsapp' ? '#ffffff' : '#0f172a')))}" />
+                            </div>
+                            <div class="field" style="margin-bottom:0;">
+                              <label>Warna Border</label>
+                              <input class="input" type="color" data-bf="${idx}:btnBorder" value="${escapeHtml((b.btnBorder && b.btnBorder.startsWith('#')) ? b.btnBorder : '#e2e8f0')}" />
+                            </div>
+                            <div class="field" style="margin-bottom:0;">
+                              <label>Bg Kotak Ikon</label>
+                              <input class="input" type="color" data-bf="${idx}:iconBg" value="${escapeHtml((b.iconBg && b.iconBg.startsWith('#')) ? b.iconBg : '#f1f5f9')}" />
+                            </div>
+                          </div>
+                        </div>`
+                      : ''
+                  }
                   ${
                     type !== 'header'
                       ? `<details class="adv-details">
@@ -1396,6 +1446,43 @@ function bindEvents() {
       state.dirty = true;
       renderApp();
       toast('Gambar dihapus.');
+    });
+  });
+
+  // Per-button color quick presets
+  root.querySelectorAll('[data-btn-preset]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const [idxStr, preset] = btn.dataset.btnPreset.split(':');
+      const blk = site.blocks[Number(idxStr)];
+      if (!blk) return;
+      if (preset === 'white') {
+        blk.btnBg = '#ffffff';
+        blk.btnText = '#0f172a';
+        blk.iconColor = '#0f172a';
+        blk.btnBorder = '#e2e8f0';
+        blk.iconBg = '#f1f5f9';
+      } else if (preset === 'black') {
+        blk.btnBg = '#0f172a';
+        blk.btnText = '#ffffff';
+        blk.iconColor = '#ffffff';
+        blk.btnBorder = '#0f172a';
+        blk.iconBg = '#1e293b';
+      } else if (preset === 'wa') {
+        blk.btnBg = '#22c55e';
+        blk.btnText = '#ffffff';
+        blk.iconColor = '#ffffff';
+        blk.btnBorder = '#16a34a';
+        blk.iconBg = '#16a34a';
+      } else {
+        delete blk.btnBg;
+        delete blk.btnText;
+        delete blk.iconColor;
+        delete blk.btnBorder;
+        delete blk.iconBg;
+      }
+      state.dirty = true;
+      renderApp();
+      toast('Warna tombol diperbarui!');
     });
   });
 

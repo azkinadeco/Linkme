@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { handleApiRequest } from './server.js';
-import { loadDB } from './db.js';
+import { loadDBAsync } from './db.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -67,8 +67,8 @@ function renderPublicHtml({ title, description, slug = '' }) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/shared/page.css?v=6" />
-  <link rel="stylesheet" href="/assets/public.css?v=6" />
+  <link rel="stylesheet" href="/shared/page.css?v=7" />
+  <link rel="stylesheet" href="/assets/public.css?v=7" />
 </head>
 <body>
   <div id="app" data-slug="${escapeAttr(slug)}" data-api-url="" data-admin-url="/admin">
@@ -76,7 +76,7 @@ function renderPublicHtml({ title, description, slug = '' }) {
   </div>
   <div id="modal-root"></div>
   <div id="toast-root"></div>
-  <script type="module" src="/assets/app.js?v=6"></script>
+  <script type="module" src="/assets/app.js?v=7"></script>
 </body>
 </html>`;
 }
@@ -96,14 +96,14 @@ function renderAdminHtml() {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/shared/page.css?v=6" />
-  <link rel="stylesheet" href="/admin/assets/admin.css?v=6" />
+  <link rel="stylesheet" href="/shared/page.css?v=7" />
+  <link rel="stylesheet" href="/admin/assets/admin.css?v=7" />
 </head>
 <body>
   <div id="admin-root" data-api-url="" data-public-url=""></div>
   <div id="admin-modal"></div>
   <div id="admin-toast"></div>
-  <script type="module" src="/admin/assets/admin.js?v=6"></script>
+  <script type="module" src="/admin/assets/admin.js?v=7"></script>
 </body>
 </html>`;
 }
@@ -185,7 +185,7 @@ export default async function handler(req, res) {
 
   // 7. Business Link Me Slug Page (/:slug)
   const slug = decodeURIComponent(pathname.replace(/^\/+|\/+$/g, '').split('/')[0]);
-  const db = loadDB();
+  const db = await loadDBAsync();
   const site = (db.sites || []).find((s) => s.slug.toLowerCase() === slug.toLowerCase() && s.published !== false);
   const title = site ? `${site.name} — Link Me` : `${slug} — Link Me`;
   const description = site?.bio || 'Kunjungi semua link penting dalam satu halaman simple.';
