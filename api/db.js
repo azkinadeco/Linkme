@@ -4,7 +4,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DATA_DIR = path.resolve(__dirname, '../data');
+const DATA_DIR = process.env.VERCEL ? '/tmp/linkme-data' : path.resolve(__dirname, '../data');
 const DB_PATH = path.join(DATA_DIR, 'db.json');
 
 export function hashPassword(password, salt = crypto.randomBytes(16).toString('hex')) {

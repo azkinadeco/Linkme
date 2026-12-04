@@ -6,8 +6,8 @@ const root = document.getElementById('admin-root');
 const modalRoot = document.getElementById('admin-modal');
 const toastRoot = document.getElementById('admin-toast');
 
-const API_URL = root.dataset.apiUrl || 'http://localhost:7300';
-const PUBLIC_URL = root.dataset.publicUrl || 'http://localhost:7100';
+const API_URL = root.dataset.apiUrl !== undefined ? root.dataset.apiUrl : 'http://localhost:7300';
+const PUBLIC_URL = root.dataset.publicUrl !== undefined ? (root.dataset.publicUrl || window.location.origin) : 'http://localhost:7100';
 
 const state = {
   token: localStorage.getItem('linkme_admin_token') || '',

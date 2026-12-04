@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { loadDB, saveDB, hashPassword, verifyPassword, createId, slugify } from './db.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const UPLOADS_DIR = path.resolve(__dirname, '../data/uploads');
+const UPLOADS_DIR = process.env.VERCEL ? '/tmp/linkme-data/uploads' : path.resolve(__dirname, '../data/uploads');
 const PORT = Number(process.env.API_PORT || 7300);
 
 const IMG_MIME = {
@@ -52,6 +52,9 @@ function saveUploadedImage(body, req, port) {
   if (!ext) return { error: 'Tipe gambar tidak didukung. Gunakan JPG, PNG, WebP, atau GIF.' };
   const buf = Buffer.from(match[2], 'base64');
   if (buf.length > 8 * 1024 * 1024) return { error: 'Ukuran gambar maksimal 8MB.' };
+  if (process.env.VERCEL) {
+    return { url: dataUrl };
+  }
   if (!fs.existsSync(UPLOADS_DIR)) fs.mkdirSync(UPLOADS_DIR, { recursive: true });
   const fileName = `${createId('img')}${ext}`;
   fs.writeFileSync(path.join(UPLOADS_DIR, fileName), buf);
@@ -223,26 +226,24 @@ function computeSiteAnalytics(db, site, days = 14) {
   };
 }
 
-export function startApiServer(port = PORT) {
+export async function handleApiRequest(req, res, port = PORT) {
   loadDB();
+  if (req.method === 'OPTIONS') {
+    res.writeHead(204, {
+      'Access-Control-Allow-Origin': '*',
+      'Access-Control-Allow-Headers': 'Content-Type, Authorization',
+      'Access-Control-Allow-Methods': 'GET, POST, PUT, PATCH, DELETE, OPTIONS'
+    });
+    res.end();
+    return;
+  }
 
-  const server = http.createServer(async (req, res) => {
-    if (req.method === 'OPTIONS') {
-      res.writeHead(204, {
-        'Access-Control-Allow-Origin': '*',
-        'Access-Control-Allow-Headers': 'Content-Type, Authorization',
-        'Access-Control-Allow-Methods': 'GET, POST, PUT, PATCH, DELETE, OPTIONS'
-      });
-      res.end();
-      return;
-    }
+  const urlObj = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
+  const pathname = urlObj.pathname;
+  const method = req.method;
+  const db = loadDB();
 
-    const urlObj = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
-    const pathname = urlObj.pathname;
-    const method = req.method;
-    const db = loadDB();
-
-    try {
+  try {
       // Serve uploaded images
       if (method === 'GET' && pathname.startsWith('/uploads/')) {
         const safeName = path.basename(pathname.slice('/uploads/'.length));
@@ -776,8 +777,11 @@ export function startApiServer(port = PORT) {
     } catch (err) {
       sendJson(res, 500, { error: err.message || 'Internal Server Error' });
     }
-  });
+}
 
+export function startApiServer(port = PORT) {
+  loadDB();
+  const server = http.createServer((req, res) => handleApiRequest(req, res, port));
   server.listen(port, () => {
     console.log(`[Link Me API]    http://localhost:${port}`);
   });

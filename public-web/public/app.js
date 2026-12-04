@@ -7,8 +7,8 @@ const modalRoot = document.getElementById('modal-root');
 const toastRoot = document.getElementById('toast-root');
 
 const slug = root.dataset.slug || '';
-const API_URL = root.dataset.apiUrl || 'http://localhost:7300';
-const ADMIN_URL = root.dataset.adminUrl || 'http://localhost:7200';
+const API_URL = root.dataset.apiUrl !== undefined ? root.dataset.apiUrl : 'http://localhost:7300';
+const ADMIN_URL = root.dataset.adminUrl !== undefined ? root.dataset.adminUrl : 'http://localhost:7200';
 
 function showToast(msg) {
   toastRoot.innerHTML = `<div class="pub-toast">${escapeHtml(msg)}</div>`;

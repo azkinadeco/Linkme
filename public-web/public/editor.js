@@ -3,7 +3,7 @@ import { renderLinkMePage, escapeHtml } from '/shared/renderer.js';
 
 const root = document.getElementById('editor-root');
 const toastRoot = document.getElementById('toast-root');
-const API_URL = root.dataset.apiUrl || 'http://localhost:7300';
+const API_URL = root.dataset.apiUrl !== undefined ? root.dataset.apiUrl : 'http://localhost:7300';
 
 const state = {
   token: '',
